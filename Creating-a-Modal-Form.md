@@ -31,7 +31,7 @@ This is where it gets a little tricky, you will need to modify the source of the
     </div>
 </div>
 ```
-Be aware of the following: you will need to make sure your the id of the parent container matches the data-target in the button you created in the first step. In the examples above the data-target="#my-meaningful-form-id" and the id of the container is "my-meaningful-form-id".
+**Be aware**, you will need to make sure your the id of the parent container matches the data-target in the button you created in the first step. In the examples above the data-target="#my-meaningful-form-id" and the id of the container is "my-meaningful-form-id".
 
 ## Test
 Once you save your page, confirm the following:
