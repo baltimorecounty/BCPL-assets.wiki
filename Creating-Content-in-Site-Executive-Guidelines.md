@@ -22,3 +22,21 @@ Creating tables should be just about the same it always was with one additional 
 </div>
 
 ```
+
+## Using Icons 
+We use [Font Awesome](https://fontawesome.com/v4.7.0/) for icons through out the site. In order to include your icon(s) in Site Executive, you must modify the markup:
+
+**BAD** - Tag will be stripped in Site Executive
+```html
+<i class="fa fa-handshake-o" aria-hidden="true"></i>
+```
+
+**GOOD** - We tricked Site Executive, and our icon will be included in the page
+```html
+<i class="fa fa-handshake-o" aria-hidden="true">&nbsp;</i>
+```
+
+**BEST** - Our icon will be included and the `nbsp;` will be hidden so our icon will display as intended
+```html
+<i class="fa fa-handshake-o" aria-hidden="true"><span>&nbsp;</span></i>
+```
