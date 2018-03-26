@@ -2,7 +2,8 @@ The MyLibrarian Appoinment "email switcher" will:
 
 1. Look at the branch name
 1. Find that branch in branch-amenities.json
-1. Set the email from the `myLibrarianEmail` property by populating the hidden `_seResultMail` field.
+1. Read the email address from the `myLibrarianEmail` property
+1. Populate the hidden `_seResultMail` field's value
 
 Example: 
 
