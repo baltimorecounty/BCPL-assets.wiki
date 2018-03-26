@@ -1,1 +1,7 @@
 Welcome to the BCPL-assets wiki!
+
+## How-to Guides
+
+1. [[Creating Content in Site Executive Guidelines]]
+1. [[Creating a Modal Form]]
+1. [[MyLibrarian Email Switcher Setup]]
