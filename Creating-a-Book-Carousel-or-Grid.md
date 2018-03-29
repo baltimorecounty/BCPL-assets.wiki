@@ -20,7 +20,7 @@ Note: You *must* have Slick installed on your page's template. Verify the follow
 
 ### JavaScript settings
 
-The following settings must be supplied in a JSON object as shown in the examples below.
+The following settings must be supplied in a JSON object as shown in the examples below. If you don't supply any settings, you'll get a normal carousel.
 
 - **isGrid** _(optional)_ This should be set to **true** if you want the carousel displayed as a grid. 
 - **isTitleSearch** _(optional)_ This should be set to **true** if you want the links to perform a title search. 
