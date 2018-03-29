@@ -5,7 +5,7 @@ On some pages you want create additional links in the secondary nav. This guide 
 1. Navigate to the bcpl site
 1. _inclusions < related-topics
 1. Create a structure that matches the target page that you want to include these related topics, making it easy to follow
-1. Create a page and name it the same as the target page you are including the inclusion in
+1. Create a page and name it the same as the target page you are including the inclusion in. Use the default template for this inclusion.
 
 ## Edit the Related Topics
 There are two methods for creating a related topics inclusion. With either method **you should use the Site Executive tools to add and remove list items and/or links as well as editing links**.
