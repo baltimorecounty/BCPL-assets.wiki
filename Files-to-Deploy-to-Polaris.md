@@ -1,0 +1,38 @@
+The following files need to be zipped and deployed to Polaris.
+
+***
+- / (root)
+    - site.master
+    - default.aspx
+    - error.aspx
+    - logon.aspx
+    - message.aspx
+- custom/ (everything except custom/themes/bcpl-powerpac/scss)
+- search/
+    - search/request.aspx
+    - search/searchresults.aspx
+    - search/titlelist.aspx
+    - search/components/ajaxResults.aspx
+    - search/components/ajaxSearchOptions.aspx
+    - search/usercontrols/ctrlTitle.ascx
+    - search/usercontrols/searchbarkeyword.ascx
+    - search/usercontrols/searchbaradvanced.ascx
+    - search/usercontrols/TitleListNavigationControl.ascx
+- usercontrols/
+    - usercontrols/dashboards.ascx
+    - usercontrols/dashboardnarrowsearch.ascx
+- patronaccount/
+    - patronaccount/default.aspx
+    - patronaccount/basicinfo.ascx
+    - patronaccount/itemsout.aspx
+    - patronaccount/requests.aspx
+    - patronaccount/finesfees.aspx
+    - patronaccount/searchagent.aspx
+    - patronaccount/searchagentupdate.aspx
+    - patronaccount/selfregister.aspx
+    - patronaccount/verifyassentsearchagent.aspx
+    - patronaccount/readinghistory.aspx
+- help/
+    - help/default.aspx
+- scripts/
+    - scripts/powerpac.js
