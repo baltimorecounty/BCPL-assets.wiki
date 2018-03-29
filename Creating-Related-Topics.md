@@ -19,7 +19,7 @@ You can either make a copy of another existing related topics inclusion and edit
 You will need the following markup to create related topics
 
 ```html
-<div class="related-topics-widget hidden hidden-sm hidden-xs">
+<div class="related-topics-widget hidden">
   <h3>Related Topics</h3>
   <ul>
     <li>&nbsp;</li>
