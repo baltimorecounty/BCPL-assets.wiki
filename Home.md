@@ -7,3 +7,8 @@ Welcome to the BCPL-assets wiki!
 1. [[Creating a Modal Form]]
 1. [[Creating Related Topics]]
 1. [[MyLibrarian Email Switcher Setup]]
+
+## Release Guides
+
+1. [[Polaris Setting Changes]]
+1. [[Deploying a Major Release]]
