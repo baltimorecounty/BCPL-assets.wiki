@@ -82,7 +82,7 @@ You can also display books as a grid.
 <div class="book-carousel" data-carousel-id="57636"></div>
 
 <script>
-	$(function() { bcpl.bookCarousel.init({ isTitleSearch: false, isGrid: true }) });
+	$(function() { bcpl.bookCarousel.init({ isGrid: true }) });
 </script>
 ```
 
