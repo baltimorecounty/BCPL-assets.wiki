@@ -21,7 +21,7 @@ This is where it gets a little tricky, you will need to modify the source of the
     <div class="modal-dialog" role="document">
         <div class="modal-content">
             <div class="modal-header">
-                <!-- object inclusion of inclusions/shared/modal-close-button -->
+                <!-- insert an object inclusion here you will want, inclusions/shared/modal-close-button -->
                 <h4 class="modal-title">A Title that Describes Your Form Goes Here</h4>
             </div>
             <div class="modal-body">
