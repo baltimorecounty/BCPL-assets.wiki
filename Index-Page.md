@@ -37,5 +37,5 @@
 1. Verify the 'Adjust Contrast' toggle buttons changes the color of the page to a color scheme Marty can use, or otherwise darker colors with more contrast
 1. Verify that the 'Adjust Contrast' toggles back when selected another time
 
-### Translate
-1. Verify 
+### Footer - Translate
+1. Verify the tranlate select toggles languages
