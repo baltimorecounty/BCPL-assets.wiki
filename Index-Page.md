@@ -2,12 +2,6 @@
 
 ## Functionality to Verify
 
-### Super Nav
-**Insert Picture Here**
-1. Verify that the nav items without arrows go to different pages and DO NOT drop down
-1. Verify that the nav items with arrows display the super nav 
-1. Verify that the nav items with arrows collapse after they are expanded
-
 ### Carousel
 1. Verify that the carousel display multiple images with different content blocks
 
