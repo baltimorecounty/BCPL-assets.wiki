@@ -1,4 +1,4 @@
-- https://staging.bcpl.info/locations/index.html
+- https://www.bcpl.info/locations/index.html
 
 ## Functionality to Verify
 
@@ -22,6 +22,14 @@
 
 ### Tags
 
+1. Verify clicking a tag turns the tag purple and filters the list.
+1. Verify clicking multiple tags turns the tags purple and filters the list.
+1. Verify selecting Branch Amenity filters will turn the matching tags purple.
+
 ### Contact
 
+1. Verify clicking a branch's contact link will show a modal with a contact form.
+
 ### Phone Numbers
+
+1. Verify clicking the phone number will ask you to select an app.
