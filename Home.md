@@ -13,4 +13,7 @@ Welcome to the BCPL-assets wiki!
 1. [[Polaris Setting Changes]]
 1. [[Deploying a Major Release]]
 1. [[Files to Deploy to Polaris]]
-1. [[Site Launch Test Plan]]
+
+## Site Launch Test Plan
+1. [[Index Page]]
+1. [[Locations Page]]
