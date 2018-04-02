@@ -4,8 +4,8 @@
 
 ### Sidebar
 
-1. The top link should take you back to the locations page.
-1. The branch links should take you to the selected branch's details page.
+1. Verify the top link takes you back to the locations page.
+1. Verify branch links take you to the selected branch's details page.
 
 ### Main Section
 
