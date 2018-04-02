@@ -26,10 +26,3 @@
 1. Verify the arrows move books in either direction
 1. Verify the 'View All Recommended Fiction' link takes you to the catalog and filters recommended fiction books
 1. Verify steps 1 and 2 for the other tabs
-
-### Footer - Adjust Contrast
-1. Verify the 'Adjust Contrast' toggle buttons changes the color of the page to a color scheme Marty can use, or otherwise darker colors with more contrast
-1. Verify that the 'Adjust Contrast' toggles back when selected another time
-
-### Footer - Translate
-1. Verify the tranlate select toggles languages
