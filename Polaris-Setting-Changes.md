@@ -35,7 +35,12 @@ The following setting changes will need to be made in Polaris.
     - Authors
     - Other Databases
     - Series			
-			
+
+**Administration > Explorer > System > System: BCPL > Profiles > PAC > Patron Access Options**
+
+- Tab: Contact Info
+    - Check the box for "Almost overdue/Auto-renew" (near the bottom)
+
 **Administration > System > Server > ILS-TEST > Parameters:**
 
 - URL of the Mobile PAC's root; change use HTTPS instead of HTTP
