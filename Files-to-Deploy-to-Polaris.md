@@ -32,6 +32,11 @@ The following files need to be zipped and deployed to Polaris.
     - patronaccount/selfregister.aspx
     - patronaccount/verifyassentsearchagent.aspx
     - patronaccount/readinghistory.aspx
+- payments/
+    - payments/processingfees.aspx
+    - payments/payment.aspx
+    - payments/paymentverification.aspx
+    - payments/success.aspx
 - help/
     - help/default.aspx
 - scripts/
