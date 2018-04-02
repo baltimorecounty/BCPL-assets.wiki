@@ -17,3 +17,7 @@ Welcome to the BCPL-assets wiki!
 ## Site Launch Test Plan
 1. [[Index Page]]
 1. [[Locations Page]]
+1. [[Location Details Page]]
+1. [[Databases Page]]
+1. [[Blog]]
+1. [[Events Page]]
