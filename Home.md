@@ -23,4 +23,3 @@ Welcome to the BCPL-assets wiki!
 1. [[Blog Home]]
 1. [[Blog Post]]
 1. [[Events Page]]
-1. [[Footer Features]]
