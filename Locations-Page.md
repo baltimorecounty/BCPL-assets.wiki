@@ -18,6 +18,8 @@
 
 ### Branch Links
 
+1. Verify clicking on the branch photo in the branch list will take you to the branch details page.
+
 ### Tags
 
 ### Contact
