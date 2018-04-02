@@ -2,12 +2,12 @@
 
 ## Functionality to Verify
 
-### Locations Sidebar
+### Sidebar
 
 1. The top link should take you back to the locations page.
 1. The branch links should take you to the selected branch's details page.
 
-### Main Section of Page
+### Main Section
 
 1. There is a branch photo spanning the main section of the page.
 1. The heading is the branch name and the word "Branch".
