@@ -9,13 +9,14 @@
 
 ### Main Section
 
-1. There is a branch photo spanning the main section of the page.
-1. The heading is the branch name and the word "Branch".
-1. There are driving and transit direction links that take you to Google Maps.
-1. Clicking the phone number will prompt you to select an app.
-1. Three upcoming events are listed for the branch.
-1. Clicking "View All Events" will take you to the events page.
-1. Clicking an event will take you to the event details page.
-1. Services and Amenities links take you to content pages.
-1. Hours are listed that match the main locations page.
+1. Verify there is a branch photo spanning the main section of the page.
+1. Verify the heading is the branch name and the word "Branch".
+1. Verify there are driving and transit direction links that take you to Google Maps.
+1. Verify clicking the Email button will open a contact form in a modal.
+1. Verify clicking the phone number will prompt you to select an app.
+1. Verify three upcoming events are listed for the branch.
+1. Verify clicking "View All Events" will take you to the events page.
+1. Verify clicking an event will take you to the event details page.
+1. Verify Services and Amenities links take you to content pages.
+1. Verify hours are listed that match the main locations page.
 
