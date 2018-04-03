@@ -5,13 +5,6 @@
 ### Carousel
 1. Verify that the carousel display multiple images with different content blocks
 
-### Search
-1. Verify the search expand a search input when the search button is selected
-1. Verify the expanded search area collapses when you select the search button a second time
-1. Verify that when you searching the catalog, you are navigated to a catalog search
-1. Verify that when you searching the events, you are navigated to a events page, with a search that matches the one you inputed
-1. Verify that when you searching the web site, you are navigated to a search results page.
-
 ### Featured Events Widget
 1. Verify there are four events visible on the featured events section
 1. Verify that selecting an event takes you to it's details page
