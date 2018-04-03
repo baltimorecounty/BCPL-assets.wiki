@@ -34,3 +34,5 @@ Welcome to the BCPL-assets wiki!
 
 ## Site Launch Test Plan (Polaris)
 1. [[Look and Feel]]
+1. Verify Payments work (Mike Snyder)
+1. Verify Digital Materials buttons in the search results work. (Mike Snyder)
