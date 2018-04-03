@@ -1,5 +1,7 @@
 - https://www.bcpl.info/events-and-programs/list.html#!/
 
+**Note: Event registration is connected to production events. Before testing registration, ask a Web Services SignUp admin to create a test event. Once you've finished testing, make sure the test event is deactivated.**
+
 ## Functionality to Verify
 
 ### Events List
@@ -11,7 +13,7 @@
 1. Verify selecting **Event Types** filters events based on your selections *
 1. Verify selecting **Age Groups** filters events based on your selections *
 
-*Note: You any combination of these together to ensure the filters are working properly
+*Note: You may use any combination of these together to ensure the filters are working properly
 ### Event Details
 1. Verify the selecting an event (without registration required) takes you to the event details screen
 1. Verify it shows details about the event including type and branch
