@@ -30,3 +30,4 @@
 1. Verify you can return to the events list
 1. Verify when you select the Register button it navigates you to a registration form
 1. Verify that the register button is enabled, once the form is completed
+1. Verify you can register for a "test" event. Should see a message and receive an email.
