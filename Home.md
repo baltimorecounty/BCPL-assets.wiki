@@ -29,6 +29,7 @@ Welcome to the BCPL-assets wiki!
 1. [[Hub Pages]]
 1. [[Accordions]]
 1. [[Footer Features]]
+1. [[Modal Gallery]]
 
 ## Site Launch Test Plan (Polaris)
 1. [[Look and Feel]]
