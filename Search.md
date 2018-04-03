@@ -4,7 +4,7 @@ We want to test the search on the homepage as well as an internal page.
 * https://bcpl.info/books-and-more/our-collections.html
 
 ## Functionality to Verify
-
+### Basic
 1. Verify the search expand a search input when the search button is selected
 1. Verify the expanded search area collapses when you select the search button a second time
 
