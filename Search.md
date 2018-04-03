@@ -1,4 +1,7 @@
-### Search
+* https://bcpl.info/index.html
+
+## Functionality to Verify
+
 1. Verify the search expand a search input when the search button is selected
 1. Verify the expanded search area collapses when you select the search button a second time
 1. Verify that when you searching the catalog, you are navigated to a catalog search
