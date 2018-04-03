@@ -1,4 +1,7 @@
+We want to test the search on the homepage as well as an internal page.
+
 * https://bcpl.info/index.html
+* https://bcpl.info/books-and-more/our-collections.html
 
 ## Functionality to Verify
 
