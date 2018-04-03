@@ -1,4 +1,9 @@
-In some cases you may want to create a form that is embedded in a modal. By following this guide you will be well on your way to doing that.
+Most SiteExecutive forms should open in a modal window triggered by a CTA button. To simplify this process, the forms and other necessary code are wrapped in a content inclusion.
+
+* To add an existing form to a page, simply add its inclusion, located in **_inclusions > forms**.
+* To create a new form, you can copy and modify an existing inclusion.
+
+Use this guide to create a new form from scratch or understand how to modify an existing one.
 
 ## Add the Button to Trigger the Modal
 You will need to add an `html snippet` to your page, here is an example of how it should look:
