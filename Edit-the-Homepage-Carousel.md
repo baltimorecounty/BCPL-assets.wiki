@@ -1,6 +1,6 @@
 ## Slide HTML and Setting Backgrounds
 
-Here is a sample of the HTML for a single slide. 
+The instructions below will assist you in creating slides and setting slide backgrounds.
 
 ### Backgrounds
 
