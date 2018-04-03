@@ -1,4 +1,5 @@
 - Any page except the home page.
+- https://ils-test.bcpl.lib.md.us/polaris/
 
 ## Functionality to Verify
 
