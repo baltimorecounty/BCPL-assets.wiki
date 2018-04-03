@@ -1,6 +1,6 @@
-- https://www.bcpl.info/events-and-programs/list.html#!/
-
 # Note: Event registration is connected to production events. Before testing registration, ask a Web Services SignUp admin to create a test event. Once you've finished testing, make sure the test event is deactivated.
+
+- https://www.bcpl.info/events-and-programs/list.html#!/
 
 ## Functionality to Verify
 
