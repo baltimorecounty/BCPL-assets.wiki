@@ -1,6 +1,9 @@
 The following setting changes will need to be made in Polaris.
 
 ***
+**Administration > Explorer > System > System: BCPL > Profiles > PAC > Enriched Data**
+- Tab: Syndetics
+  - Change the *http* in the "URL prefix" field to *https*.
 
 **Administration > Explorer > System > System: BCPL > Profiles > PowerPAC > Title Display: Configure**
 - Configuration: Brief (Monograph)
