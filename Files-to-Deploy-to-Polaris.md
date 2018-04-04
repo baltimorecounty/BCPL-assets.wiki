@@ -17,6 +17,7 @@ The following files need to be zipped and deployed to Polaris.
     - search/usercontrols/ctrlTitle.ascx
     - search/usercontrols/searchbarkeyword.ascx
     - search/usercontrols/searchbaradvanced.ascx
+    - search/usercontrols/searchbarboolean.ascx
     - search/usercontrols/TitleListNavigationControl.ascx
 - usercontrols/
     - usercontrols/dashboards.ascx
