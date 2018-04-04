@@ -42,3 +42,4 @@ The following files need to be zipped and deployed to Polaris.
     - help/default.aspx
 - scripts/
     - scripts/powerpac.js
+    - scripts/bcpl/local-master.js
