@@ -1,0 +1,94 @@
+## 1 - Navigation
+1.1 - Verify that you can edit a search after the initial search results are displayed.
+
+1.2 - Verify that you can alter the default number of titles retrieved on a page.
+
+## 2 - Searching
+2.1 - Verify that each of the following search types works correctly: Keyword, Advanced, and Boolean
+
+2.2 - Verify that search limiters function correctly.
+
+2.3 - Verify display of list results.
+
+    2.3.1 - Verify that list can be sorted.
+
+    2.3.2 - From the list display, verify that you can save a search
+
+
+2.4 - Verify that you can select a title.
+
+    2.4.1 - Verify full display is correct.
+
+        2.4.1.1 - Verify that Polaris drawers function and display properly including:
+
+            2.4.1.1.1 - All Syndetics Drawers such as
+
+                2.4.1.1.1.1 - Summary
+
+                2.4.1.1.1.2 - Trade Reviews
+
+                2.4.1.1.1.3 - First Chapter
+
+                2.4.1.1.1.4 - Fiction/Biography Profile
+
+                2.4.1.1.1.5 - Large Cover
+
+                2.4.1.1.1.6 - Series
+
+            2.4.1.1.2 - All NoveList Drawers
+
+                2.4.1.1.2.1 - Suggestions and More
+
+    2.4.2 - Verify that embed MARC subject and author hyperlink function.
+
+    2.4.3 - Verify that embed MARC 856 tags (“website”) function.
+
+    2.4.4 - Verify that availability link functions properly.
+
+    2.4.5 - Verify that the Social Share feature works within the catalog.
+
+    2.4.6 - Verify that you can successfully Place a Request
+
+
+2.5 - Verify that a title can be add to a list
+
+2.6 - Verify that you can successfully checkout digital material
+
+## 3 - My Account
+3.1 - Verify that you can view your account
+
+3.2 - Verify that you can edit your account information
+
+3.3 - Verify that you can renew material
+
+3.4 - Verify that you can cancel requested materials
+
+3.5 - Verify that you can postpone requested material.
+
+3.6 - Verify that you can create a new list for saved materials.
+
+    3.6.1 - Verify that you can edit a list
+
+    3.6.2 - Verify that you can deleted a list
+
+
+3.7 - Verify that you can create a saved search
+
+    3.7.1 - Verify that you can edit a saved search
+
+    3.7.2 - Verify that you can delete a saved search
+
+
+## 4 - Refine Panel
+4.1 - Verify that the refine panel displays and links properly
+
+4.2 - Verify that you can toggle “recent views” on and off
+
+
+# 5 - Database Validation
+5.1 - Verify that validation from in-house locations.
+
+5.2 - Verify that validation from remote locations.
+
+5.3 - Verify that validation is persistent for all appropriate functions as long as the window is open.
+
