@@ -2,6 +2,7 @@ Welcome to the BCPL-assets wiki!
 
 ## How-to Guides
 
+1. [[Contraster Setup]]
 1. [[Creating a Book Carousel or Grid]]
 1. [[Creating Content in Site Executive Guidelines]]
 1. [[Creating a Modal Form]]
@@ -10,7 +11,6 @@ Welcome to the BCPL-assets wiki!
 1. [[Managing the Blog]]
 1. [[MyLibrarian Email Switcher Setup]]
 1. [[Sort Structured Content by Date]]
-1. [[Contraster Setup]]
 1. [[Tablenator Setup]]
 
 ## Release Guides
