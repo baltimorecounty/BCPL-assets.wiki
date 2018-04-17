@@ -9,6 +9,7 @@ Welcome to the BCPL-assets wiki!
 1. [[Edit the Homepage Carousel]]
 1. [[Managing the Blog]]
 1. [[MyLibrarian Email Switcher Setup]]
+1. [[Sort Structured Content by Date]]
 
 ## Release Guides
 
