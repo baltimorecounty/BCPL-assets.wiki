@@ -10,6 +10,8 @@ Welcome to the BCPL-assets wiki!
 1. [[Managing the Blog]]
 1. [[MyLibrarian Email Switcher Setup]]
 1. [[Sort Structured Content by Date]]
+1. [[Contraster Setup]]
+1. [[Tablenator Setup]]
 
 ## Release Guides
 
