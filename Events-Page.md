@@ -20,14 +20,14 @@
 ### Event Details - No Registration
 1. Verify that selecting an event without registration takes you to the event details screen
 1. Verify it shows details about the event including type and branch
-1. Verify you can email that event to a friend
+1. Verify you can email that event to a friend (Note: just make sure it opens your email client with the right information, you don't actually have to send the email)
 1. Verify you can download that event to your calendar
 1. Verify you can return to the events list
 
 ### Event Details - With Registration
 1. Verify that selecting an event with registration required takes you to the event details screen
 1. Verify it shows details about the event including type and branch
-1. Verify you can email the event to a friend
+1. Verify you can email the event to a friend (Note: just make sure it opens your email client with the right information, you don't actually have to send the email)
 1. Verify you can download the event to your calendar
 1. Verify you can return to the events list
 
