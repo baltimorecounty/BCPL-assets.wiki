@@ -24,7 +24,7 @@ Welcome to the BCPL-assets wiki!
 1. [[Search]]
 1. [[Alerts]]
 1. [[Breadcrumbs and Print/Share]]
-1. [[Site Navigation]]
+1. [[Global Navigation]]
 1. [[Locations Page]]
 1. [[Location Details Page]]
 1. [[Databases Page]]
