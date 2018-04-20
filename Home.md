@@ -19,7 +19,7 @@ Welcome to the BCPL-assets wiki!
 1. [[Deploying a Major Release]]
 1. [[Files to Deploy to Polaris]]
 
-## Site Launch Test Plan (SiteExecutive)
+## Test Plan (SiteExecutive)
 1. [[Index Page]]
 1. [[Search]]
 1. [[Alerts]]
