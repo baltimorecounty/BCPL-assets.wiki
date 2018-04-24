@@ -36,5 +36,15 @@ to version the following files:
 * /sebin/b/m/master.min.js
 
 ### Single-Page Apps
+You'll want to go to the specific pages and update the properties to cache-bust the Angular Single-Page Apps.
+
+#### Databases (same file as Locations)
+* /sebin/x/c/app.js
+
+#### Locations (same file as Databases)
+* /sebin/x/c/app.js
+
+#### Events
+* /sebin/x/d/app.js
 
 ## Cache busting Polaris
