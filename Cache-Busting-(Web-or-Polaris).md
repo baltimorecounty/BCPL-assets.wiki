@@ -10,12 +10,30 @@ For example, `myFile.js?v=1.1.0`.
 
 Update the **BCPL-Home** template properties, and add/update the version querystrings for the following files:
 
-/sebin/b/m/master.min.js
-/sebin/d/o/homepage.min.js
-/sebin/v/l/featured-events-widget.min.js
-
+* /sebin/b/m/master.min.js
+* /sebin/d/o/homepage.min.js
+* /sebin/v/l/featured-events-widget.min.js
+* /sebin/h/f/master.min.css
+* /sebin/r/e/home.min.css
+* /sebin/z/p/master-print.min.css
+* /sebin/l/w/ie.min.css
 
 ### Internal Site
+
+Update properties of the following templates:
+
+* BCPL-Blog
+* BCPL-Internal-Full-Width
+* BCPL-Internal-Hub
+* BCPL-Internal-Secondary-Nav
+* BCPL-Internal-Secondary-Nav-Branches
+
+to version the following files:
+
+* /sebin/h/f/master.min.css
+* /sebin/z/p/master-print.min.css
+* /sebin/l/w/ie.min.css
+* /sebin/b/m/master.min.js
 
 ### Single-Page Apps
 
