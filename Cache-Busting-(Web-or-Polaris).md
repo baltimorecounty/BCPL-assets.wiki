@@ -1,5 +1,8 @@
 The purpose of cache-busting is to force the end users to download the latest versions of static files, and has the side effect of letting us know what release corresponds to a deployed file.
 
+* [Cache-busting the website](https://github.com/baltimorecounty/BCPL-assets/wiki/Cache-Busting-(Web-or-Polaris)#cache-busting-the-website)
+* [Cache-busting Polaris](https://github.com/baltimorecounty/BCPL-assets/wiki/Cache-Busting-%28Web-or-Polaris%29/_edit#cache-busting-polaris)
+
 ## Cache-busting the website
 
 In order to cache-bust the website, the following files should have a version querystring appended and updated. 
