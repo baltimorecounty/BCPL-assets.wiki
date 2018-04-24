@@ -1,6 +1,6 @@
 The purpose of cache-busting is to force the end users to download the latest versions of static files, and has the side effect of letting us know what release corresponds to a deployed file.
 
-## Cache busting the website
+## Cache-busting the website
 
 In order to cache-bust the website, the following files should have a version querystring appended and updated. 
 
@@ -47,4 +47,13 @@ You'll want to go to the specific pages and update the properties to cache-bust 
 #### Events
 * /sebin/x/d/app.js
 
-## Cache busting Polaris
+## Cache-busting Polaris
+Cache-busting Polaris is both simpler and more complicated than the main website. Simpler in that you only have to modify one file, but more complicated because it's a code change that must be released.
+
+### Site.master 
+Version the following files in **site.master** and deploy. Note that the first file is actually a link to the main site's JavaScript; it will need to be cache-busted here too.
+
+* //www.bcpl.info/_js/master.min.js
+* /polaris/scripts/bcpl/local-master.js
+* /polaris/custom/themes/bcpl-powerpac/site.css
+* /polaris/custom/themes/bcpl-powerpac/site-print.css
