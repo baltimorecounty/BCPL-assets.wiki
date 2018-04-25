@@ -15,10 +15,12 @@ Welcome to the BCPL-assets wiki!
 
 ## Release Guides
 
-1. [[Polaris Setting Changes]]
+1. [[BCPL Web Service]]
+1. [[Alerts Structured Content]]
+1. [[Cache Busting (Web or Polaris)]]
 1. [[Deploying a Major Release]]
 1. [[Files to Deploy to Polaris]]
-1. [[Cache Busting (Web or Polaris)]]
+1. [[Polaris Setting Changes]]
 
 ## Test Plan (SiteExecutive)
 1. [[Index Page]]
