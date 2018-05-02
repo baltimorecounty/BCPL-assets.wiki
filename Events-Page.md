@@ -1,4 +1,4 @@
-# Note: Event registration is connected to production events. Before testing registration, ask a Web Services SignUp admin to create a test event. Once you've finished testing, make sure the test event is deactivated.
+**Note: Event registration is connected to production events. Before testing registration, ask a Web Services SignUp admin to create a test event. Once you've finished testing, make sure the test event is deactivated.**
 
 - https://www.bcpl.info/events-and-programs/list.html#!/
 
@@ -14,6 +14,7 @@
 1. Verify selecting **Event Types** filters events based on your selections. *
 1. Verify selecting **Age Groups** filters events based on your selections. *
 1. Verify selecting and deselecting filters changes the URL query string in the browser address bar.
+1. Verify that copying a query string and pasting it into a new browser window opens the events page with the appropriate filters pre-selected.
 1. Verify selecting and deselecting filters triggers the "Events list updated" window shade.
 1. Verify conditional messages display for some events: "Registration required" and "Children under 8 must be accompanied by adult."
 
