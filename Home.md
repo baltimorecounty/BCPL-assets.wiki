@@ -34,7 +34,7 @@ Welcome to the BCPL-assets wiki!
 1. [[Blog Home Test Plan]]
 1. [[Blog Post Test Plan]]
 1. [[Events Page Test Plan]]
-1. [[Hub Pages Test Plan]
+1. [[Hub Pages Test Plan]]
 1. [[Accordions Test Plan]]
 1. [[Footer Features Test Plan]]
 1. [[Modal Gallery Test Plan]]
