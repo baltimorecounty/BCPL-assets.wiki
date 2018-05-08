@@ -6,7 +6,8 @@
 1. Verify clicking the plus or minus button next to the word "Filter" will collapse/expand the list.
 1. Verify selecting a single filter will filter the branches to just branches with a matching tag.
 1. Verify selecting multiple filters will filter the branches to just branches with matching tags.
-1. Verify selecting a filter will change the map pins to match the filtered branches.
+1. Verify the window shade appears when filters are changed.
+1. Verify selecting a filter changes the map pins to match the filtered branches.
 
 ### Map
 
