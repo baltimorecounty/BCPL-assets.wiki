@@ -34,12 +34,12 @@
 1. Verify you can download the event to your calendar.
 1. Verify you can return to the events list.
 
-Verify the following registration conditions:
+**Verify the following registration conditions:**
 1. Events that require registration display "Registration required."
 1. Events starting more than a week in the future should not display a Register button and instead indicate when registration opens.
 1. Events starting less than a week in the future should display a register button.
 1. Events that have reached their capacity should display a message indicating the event is full.
-1. Events starting within a half hour should display a message indicating registration has closed. 
+1. ~~Events starting within a half hour should display a message indicating registration has closed.~~ (**Beginning with 5/16 release:** Events with a start date in the past should display a message indicating registration has closed.)
 
 ### Event Registration Form
 1. Verify when you select the Register button it navigates you to a registration form.
