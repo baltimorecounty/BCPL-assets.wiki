@@ -9,19 +9,19 @@
 1. Verify the window shade appears when filters are changed.
 1. Verify selecting a filter changes the map pins to match the filtered branches.
 
-### Map
+## Map
 
 1. Verify that pins show up on the map for the branches.
 1. Verify that you can click on a pin to get driving and transit directions.
 1. Verify the driving directions and transit directions links take you to Google Maps.
 
-### Branch Cards
+## Branch Cards
 
 1. Verify selecting the branch photo in the branch list will take you to the branch details page.
 1. Verify clicking a branch's contact link will show a modal with a contact form.
 1. Verify clicking the phone number will ask you to select an app (desktop) or prompt you to place a call (mobile).
 
-### Tags
+## Tags
 
 1. Verify clicking a tag turns the tag purple and filters the list.
 1. Verify clicking multiple tags turns the tags purple and filters the list.
