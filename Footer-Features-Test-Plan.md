@@ -18,5 +18,5 @@ Go to any page on the site.
 1. Verify the words "Adjust Contrast" also toggle the button. 
 1. Verify contrast changes persist when navigating to another page.
 
-### Translate
+## Translate
 1. Verify the translate select toggles languages.
