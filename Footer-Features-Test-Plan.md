@@ -1,4 +1,4 @@
-- Go to any page on the site.
+Go to any page on the site.
 
 ## Social Links
 
