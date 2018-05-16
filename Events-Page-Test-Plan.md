@@ -16,7 +16,7 @@
 1. Verify selecting and deselecting filters changes the URL query string in the browser address bar.
 1. Verify that copying a query string and pasting it into a new browser window opens the events page with the appropriate filters pre-selected.
 1. Verify selecting and deselecting filters triggers the "Events list updated" window shade.
-1. Verify conditional messages display for some events: "Registration required" and "Children under 8 must be accompanied by adult."
+1. Verify conditional messages display for some events: "Registration required" and "Children under 8 must be accompanied by an adult."
 
 *Note: You may use any combination of these together to ensure the filters are working properly.
 
@@ -39,7 +39,7 @@
 1. Events starting more than a week in the future should not display a Register button and instead indicate when registration opens.
 1. Events starting less than a week in the future should display a register button.
 1. Events that have reached their capacity should display a message indicating the event is full.
-1. ~~Events starting within a half hour should display a message indicating registration has closed.~~ (**Beginning with 5/16 release:** Events with a start date in the past should display a message indicating registration has closed.)
+1. Events with a start date in the past should display a message indicating registration has closed.
 
 ### Event Registration Form
 1. Verify when you select the Register button it navigates you to a registration form.
