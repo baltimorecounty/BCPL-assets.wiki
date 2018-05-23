@@ -2,9 +2,7 @@
 
 - https://www.bcpl.info/events-and-programs/list.html#!/
 
-## Functionality to Verify
-
-### Events List
+## Events List
 1. Verify a list of events is visible when you visit the page.
 1. Verify the Load More button near the end of the page loads more events.
 1. Verify the filters list collapses into a "Filter Events" expandable button on mobile.
@@ -20,14 +18,15 @@
 
 *Note: You may use any combination of these together to ensure the filters are working properly.
 
-### Event Details - No Registration
+## Event Details
+###No Registration
 1. Verify that selecting an event without registration takes you to the event details screen.
 1. Verify it shows details about the event including type and branch.
 1. Verify you can email that event to a friend. (Note: just make sure it opens your email client with the right information, you don't actually have to send the email.)
 1. Verify you can download that event to your calendar.
 1. Verify you can return to the events list.
 
-### Event Details - With Registration
+### With Registration
 1. Verify that selecting an event with registration required takes you to the event details screen.
 1. Verify it shows details about the event including type and branch.
 1. Verify you can email the event to a friend. (Note: just make sure it opens your email client with the right information, you don't actually have to send the email.)
@@ -41,7 +40,7 @@
 1. Events that have reached their capacity should display a message indicating the event is full.
 1. Events with a start date in the past should display a message indicating registration has closed.
 
-### Event Registration Form
+## Event Registration Form
 1. Verify when you select the Register button it navigates you to a registration form.
 1. Verify that selecting the Submit button before completing all fields triggers inline validation and does not allow the form to be submitted.
 1. Verify that entering valid text to a previously invalid field clears the message when you change focus.
