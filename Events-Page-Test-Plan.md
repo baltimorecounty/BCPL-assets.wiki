@@ -19,7 +19,7 @@
 *Note: You may use any combination of these together to ensure the filters are working properly.
 
 ## Event Details
-###No Registration
+### No Registration
 1. Verify that selecting an event without registration takes you to the event details screen.
 1. Verify it shows details about the event including type and branch.
 1. Verify you can email that event to a friend. (Note: just make sure it opens your email client with the right information, you don't actually have to send the email.)
