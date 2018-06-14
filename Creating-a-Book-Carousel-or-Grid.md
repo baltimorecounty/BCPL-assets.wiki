@@ -22,7 +22,7 @@ The following settings must be supplied in a JSON object as shown in the example
 - **isTitleSearch** _(optional)_ This should be set to **true** if you want the links to perform a title search. Default value: **false**.
 - **maxSlides** _(optional)_ This numeric value is the maximum number of slides that will display above the 1200px breakpoint. More than likely, this will only be used on full-width pages, and will usually be **4**. Default value: **3**.
 
-##Implementation Examples
+## Implementation Examples
 
 ### Single Carousel
 
