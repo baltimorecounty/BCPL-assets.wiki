@@ -7,6 +7,7 @@ The following files need to be zipped and deployed to Polaris.
     - error.aspx
     - logon.aspx
     - message.aspx
+	- favicon.ico
 - custom/ (everything except custom/themes/bcpl-powerpac/scss)
 - search/
     - search/request.aspx
@@ -19,6 +20,10 @@ The following files need to be zipped and deployed to Polaris.
     - search/usercontrols/searchbaradvanced.ascx
     - search/usercontrols/searchbarboolean.ascx
     - search/usercontrols/TitleListNavigationControl.ascx
+	- search/usercontrols/ctrlsearchresults.ascx
+	- seasrch/usercontrols/searchbarsimple.ascx
+	- search/misc/esources.aspx
+
 - usercontrols/
     - usercontrols/dashboards.ascx
     - usercontrols/dashboardnarrowsearch.ascx
@@ -44,3 +49,7 @@ The following files need to be zipped and deployed to Polaris.
     - scripts/powerpac.js
     - scripts/bcpl/local-master.js
     - scripts/page-specifc/*
+    - all scripts
+- rss
+    - whatis.aspx
+- themes/shared/scss/components/_toastr.scss
