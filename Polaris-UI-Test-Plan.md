@@ -1,6 +1,6 @@
 ## Share Button
 Navigate to a record detail by searching for a title and selecting "Full Display," then:
-1. Verify two share buttons exist: one on the left and on the right.
+1. Verify two share buttons exist: one on the left and one on the right.
 1. Verify both links open a full-screen AddThis modal that includes print, email and social sharing links.
 1. Verify the link being shared points to the full record. (It should end with an "&cn=" value.)
 
