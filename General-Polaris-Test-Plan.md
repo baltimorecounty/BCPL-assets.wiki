@@ -59,7 +59,7 @@
 
 2.6 - Digital Titles
 
-    **Note: integration can only be tested in prod, because there is no test instance available.**
+**Note: integration can only be tested in prod, because there is no test instance available.**
 
     2.6.1 – Verify OverDrive eBook Integration is working
 
