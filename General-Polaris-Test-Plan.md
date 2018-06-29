@@ -75,9 +75,9 @@
 
             2.6.1.2.1 – Checkout Overdrive digital material that is Kindle.
 
-            2.6.1.2.2 - Bridge to download the Overdrive digital Kindle material from within the catalog.
+            2.6.1.2.2 - Bridge to download the material from within the catalog.
 
-            2.6.1.2.3 – Return Overdrive downloaded Kindle material from within your BCPL account checkout list.
+            2.6.1.2.3 – Return downloaded material from within your BCPL account checkout list.
 
     2.6.2 – Verify cloudLibrary e-Book Integration is working
 
@@ -85,17 +85,17 @@
 
             2.6.2.1.1 – Checkout cloudLibrary digital material that is not Kindle.
 
-            2.6.2.1.2 - Bridge to download the cloudLibrary digital non-Kindle material from within the catalog.
+            2.6.2.1.2 - Bridge to download the material from within the catalog.
 
-            2.6.2.1.3 – Return cloudLibrary downloaded non-Kindle material from within your BCPL account checkout list.
+            2.6.2.1.3 – Return downloaded material from within your BCPL account checkout list.
 
         2.6.2.2 - Verify cloudLibrary Kindle Material.
 
             2.6.2.2.1 – Checkout cloudLibrary digital material that is Kindle.
 
-            2.6.2.2.2 - Bridge to download the cloudLibrary digital Kindle material from within the catalog.
+            2.6.2.2.2 - Bridge to download the material from within the catalog.
 
-            2.6.2.2.3 – Return cloudLibrary downloaded Kindle material from within your BCPL account checkout list.
+            2.6.2.2.3 – Return downloaded material from within your BCPL account checkout list.
 
 
 ## 3 - My Account
@@ -106,7 +106,7 @@
 3.3 - Verify that you can renew material
 
     3.3.1 - Click an info icon in the right column of the Items Out table.
-    Verify that a modal window opens.
+            Verify that a modal window opens.
 
 3.4 - Verify that you can cancel requested materials
 
@@ -116,7 +116,7 @@
 
     3.6.1 - Verify that you can edit a list
 
-    3.6.2 - Verify that you can deleted a list
+    3.6.2 - Verify that you can delete a list
 
     3.6.3 - Verify that you can email a list
 
