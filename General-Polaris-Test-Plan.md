@@ -52,7 +52,47 @@
 
 2.5 - Verify that a title can be add to a list
 
-2.6 - Verify that you can successfully checkout digital material
+2.6 - Digital Titles
+
+**Note: Integration can only be tested in prod, because there is no test instance available.**
+
+    2.6.1 – Verify OverDrive eBook Integration is working
+
+        2.6.1.1 – Verify OverDrive non-Kindle Material
+
+            2.6.1.1.1 – Verify that you can successfully checkout Overdrive digital material that is not Kindle.
+
+            2.6.1.1.2 - Verify that you can successfully bridge to download the Overdrive digital non-Kindle material from within the catalog.
+
+            2.6.1.1.3 – Verify that you can successfully return Overdrive downloaded non-Kindle material from within your BCPL account checkout list.
+
+        2.6.1.2 - Verify OverDrive Kindle Material
+
+            2.6.1.2.1 – Verify that you can successfully checkout Overdrive digital material that is Kindle.
+
+            2.6.1.2.2 - Verify that you can successfully bridge to download the Overdrive digital Kindle material from within the catalog.
+
+            2.6.1.2.3 – Verify that you can successfully return Overdrive downloaded Kindle material from within your BCPL account checkout list.
+
+    2.6.2 – Verify cloudLibrary e-Book Integration is working
+
+        2.6.2.1 – Verify cloudLibrary non-Kindle Material
+
+            2.6.2.1.1 – Verify that you can successfully checkout cloudLibrary digital material that is not Kindle.
+
+            2.6.2.1.2 - Verify that you can successfully bridge to download the cloudLibrary digital non-Kindle material from within the catalog.
+
+            2.6.2.1.3 – Verify that you can successfully return cloudLibrary downloaded non-Kindle material from within your BCPL account checkout list.
+
+        2.6.2.2 - Verify cloudLibrary Kindle Material.
+
+            2.6.2.2.1 – Verify that you can successfully checkout cloudLibrary digital material that is Kindle.
+
+            2.6.2.2.2 - Verify that you can successfully bridge to download the cloudLibrary digital Kindle material from within the catalog.
+
+            2.6.2.2.3 – Verify that you can successfully return cloudLibrary downloaded Kindle material from within your BCPL account checkout list.
+
+
 
 ## 3 - My Account
 3.1 - Verify that you can view your account
@@ -85,10 +125,9 @@
 4.2 - Verify that you can toggle “recent views” on and off
 
 
-# 5 - Database Validation
+## 5 - Database Validation
 5.1 - Verify that validation from in-house locations.
 
 5.2 - Verify that validation from remote locations.
 
 5.3 - Verify that validation is persistent for all appropriate functions as long as the window is open.
-
