@@ -2,13 +2,15 @@
 
 The instructions below will assist you in creating slides and setting slide backgrounds.
 
-### Backgrounds
+### Images
 
-You'll notice on the first line that the background image is set in the style attribute, and has a querystring for versioning. 
+* Images should be uploaded at 1500 by 500 pixels.
+* The background image is set in the style attribute. Due to browser caching, make sure to change the name of image or add query string for versioning. If you simply replace the image and keep the path the same, the new image will not show until the user's cache is cleared. 
 
 ### Adding Slides
 
-You may add as many slides as you wish by placing the slide HTML (below) inside the `<div class="hero-wrapper">` tag.
+* Add multiple slides by placing the slide HTML (below) inside the `<div class="hero-wrapper">` tag.
+* The carousel may have a maximum of 5 slides.
 
 ```HTML
 <div class="hero-background" style="background-image: url('/sebin/d/k/hero-image-4.jpg?v=1');">
