@@ -3,6 +3,11 @@
 
 1.2 - Verify that you can alter the default number of titles retrieved on a page.
 
+1.3 - Verify that a modal window opens when you click on a blue format icon below a thumbnail cover image in search results.
+
+1.4 - Verify that you can register for an account. (Note: just make sure the registration form displays properly, you don’t actually have to register.)
+
+
 ## 2 - Searching
 2.1 - Verify that each of the following search types works correctly: Keyword, Advanced, and Boolean
 
@@ -13,7 +18,6 @@
     2.3.1 - Verify that list can be sorted.
 
     2.3.2 - From the list display, verify that you can save a search
-
 
 2.4 - Verify that you can select a title.
 
@@ -49,12 +53,13 @@
 
     2.4.6 - Verify that you can successfully Place a Request
 
+    2.4.7 – Verify that you can successfully Place a Request with the “one click” button
 
 2.5 - Verify that a title can be add to a list
 
 2.6 - Digital Titles
 
-**Note: Integration can only be tested in prod, because there is no test instance available.**
+    **Note: integration can only be tested in prod, because there is no test instance available.**
 
     2.6.1 – Verify OverDrive eBook Integration is working
 
@@ -93,13 +98,14 @@
             2.6.2.2.3 – Verify that you can successfully return cloudLibrary downloaded Kindle material from within your BCPL account checkout list.
 
 
-
 ## 3 - My Account
 3.1 - Verify that you can view your account
 
 3.2 - Verify that you can edit your account information
 
 3.3 - Verify that you can renew material
+
+    3.3.1 - Verify that a modal window opens when you click on an info icon in the right column of the Items Out table.
 
 3.4 - Verify that you can cancel requested materials
 
@@ -111,6 +117,7 @@
 
     3.6.2 - Verify that you can deleted a list
 
+    3.6.3 - Verify that you can email a list
 
 3.7 - Verify that you can create a saved search
 
@@ -122,12 +129,10 @@
 ## 4 - Refine Panel
 4.1 - Verify that the refine panel displays and links properly
 
-4.2 - Verify that you can toggle “recent views” on and off
+4.2 - Verify that you can toggle “recently viewed titles” on and off
 
 
 ## 5 - Database Validation
 5.1 - Verify that validation from in-house locations.
 
 5.2 - Verify that validation from remote locations.
-
-5.3 - Verify that validation is persistent for all appropriate functions as long as the window is open.
