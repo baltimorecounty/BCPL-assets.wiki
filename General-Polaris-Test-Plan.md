@@ -67,9 +67,9 @@
 
             2.6.1.1.1 – Checkout Overdrive digital material that is not Kindle.
 
-            2.6.1.1.2 - Bridge to download the Overdrive digital non-Kindle material from within the catalog.
+            2.6.1.1.2 - Bridge to download the material from within the catalog.
 
-            2.6.1.1.3 – Return Overdrive downloaded non-Kindle material from within your BCPL account checkout list.
+            2.6.1.1.3 – Return downloaded material from within your BCPL account checkout list.
 
         2.6.1.2 - Verify OverDrive Kindle Material
 
@@ -105,7 +105,8 @@
 
 3.3 - Verify that you can renew material
 
-    3.3.1 - Verify that a modal window opens when you click on an info icon in the right column of the Items Out table.
+    3.3.1 - Click an info icon in the right column of the Items Out table.
+    Verify that a modal window opens.
 
 3.4 - Verify that you can cancel requested materials
 
