@@ -9,8 +9,8 @@ The instructions below will assist you in creating slides and setting slide back
 
 ### Adding Slides
 
-* Add multiple slides by placing the slide HTML (below) inside the `<div class="hero-wrapper">` tag.
 * The carousel may have a maximum of 5 slides.
+* Add multiple slides by placing the slide HTML (below) inside the `<div class="hero-wrapper">` tag.
 
 ```HTML
 <div class="hero-background" style="background-image: url('/sebin/d/k/hero-image-4.jpg?v=1');">
