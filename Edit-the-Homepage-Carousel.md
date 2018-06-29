@@ -9,7 +9,7 @@ The instructions below will assist you in creating slides and setting slide back
 
 * The carousel may have a maximum of 5 slides.
 * Add multiple slides by placing the slide HTML (below) inside the `<div class="hero-wrapper">` tag.
-* The background image is set in the style attribute. Due to browser caching, make sure to change the name of image or add query string for versioning. If you simply replace the image and keep the path the same, the new image will not show until the user's cache is cleared. 
+* The background image is set in the style attribute. Due to browser caching, make sure to change the name of image or add a query string for versioning. If you simply replace the image and keep the path the same, the new image will not show until the user's cache is cleared. 
 
 ### Sample Markup
 
