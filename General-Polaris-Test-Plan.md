@@ -65,37 +65,37 @@
 
         2.6.1.1 – Verify OverDrive non-Kindle Material
 
-            2.6.1.1.1 – Successfully checkout Overdrive digital material that is not Kindle.
+            2.6.1.1.1 – Checkout Overdrive digital material that is not Kindle.
 
-            2.6.1.1.2 - Successfully bridge to download the Overdrive digital non-Kindle material from within the catalog.
+            2.6.1.1.2 - Bridge to download the Overdrive digital non-Kindle material from within the catalog.
 
-            2.6.1.1.3 – Successfully return Overdrive downloaded non-Kindle material from within your BCPL account checkout list.
+            2.6.1.1.3 – Return Overdrive downloaded non-Kindle material from within your BCPL account checkout list.
 
         2.6.1.2 - Verify OverDrive Kindle Material
 
-            2.6.1.2.1 – Verify that you can successfully checkout Overdrive digital material that is Kindle.
+            2.6.1.2.1 – Checkout Overdrive digital material that is Kindle.
 
-            2.6.1.2.2 - Verify that you can successfully bridge to download the Overdrive digital Kindle material from within the catalog.
+            2.6.1.2.2 - Bridge to download the Overdrive digital Kindle material from within the catalog.
 
-            2.6.1.2.3 – Verify that you can successfully return Overdrive downloaded Kindle material from within your BCPL account checkout list.
+            2.6.1.2.3 – Return Overdrive downloaded Kindle material from within your BCPL account checkout list.
 
     2.6.2 – Verify cloudLibrary e-Book Integration is working
 
         2.6.2.1 – Verify cloudLibrary non-Kindle Material
 
-            2.6.2.1.1 – Verify that you can successfully checkout cloudLibrary digital material that is not Kindle.
+            2.6.2.1.1 – Checkout cloudLibrary digital material that is not Kindle.
 
-            2.6.2.1.2 - Verify that you can successfully bridge to download the cloudLibrary digital non-Kindle material from within the catalog.
+            2.6.2.1.2 - Bridge to download the cloudLibrary digital non-Kindle material from within the catalog.
 
-            2.6.2.1.3 – Verify that you can successfully return cloudLibrary downloaded non-Kindle material from within your BCPL account checkout list.
+            2.6.2.1.3 – Return cloudLibrary downloaded non-Kindle material from within your BCPL account checkout list.
 
         2.6.2.2 - Verify cloudLibrary Kindle Material.
 
-            2.6.2.2.1 – Verify that you can successfully checkout cloudLibrary digital material that is Kindle.
+            2.6.2.2.1 – Checkout cloudLibrary digital material that is Kindle.
 
-            2.6.2.2.2 - Verify that you can successfully bridge to download the cloudLibrary digital Kindle material from within the catalog.
+            2.6.2.2.2 - Bridge to download the cloudLibrary digital Kindle material from within the catalog.
 
-            2.6.2.2.3 – Verify that you can successfully return cloudLibrary downloaded Kindle material from within your BCPL account checkout list.
+            2.6.2.2.3 – Return cloudLibrary downloaded Kindle material from within your BCPL account checkout list.
 
 
 ## 3 - My Account
