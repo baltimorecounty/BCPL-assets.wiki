@@ -3,6 +3,7 @@ The instructions below will assist you in creating slides and setting slide back
 ## Images
 
 * Images should be uploaded to SE at 1400 by 500 pixels.
+* Upload images with unique names to avoid issues with browser caching. See "Adding Slides" below for more information.
 
 ## Adding Slides
 
