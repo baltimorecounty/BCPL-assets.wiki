@@ -4,6 +4,7 @@
 
 ## Events List
 1. Verify a list of events is visible when you visit the page.
+1. Verify the datepicker shows one month's worth of events, beginning on the current day.
 1. Verify the Load More button near the end of the page loads more events.
 1. Verify the filters list collapses into a "Filter Events" expandable button on mobile.
 1. Verify the **Keyword Search** filters events based on your input. * 
@@ -14,7 +15,9 @@
 1. Verify selecting and deselecting filters changes the URL query string in the browser address bar.
 1. Verify that copying a query string and pasting it into a new browser window opens the events page with the appropriate filters pre-selected.
 1. Verify selecting and deselecting filters triggers the "Events list updated" window shade.
-1. Verify conditional messages display for some events: "Registration required" and "Children under 8 must be accompanied by an adult."
+1. Verify conditional messages display for some events:
+   * "Registration required."
+   * "Children under 8 must be accompanied by an adult."
 
 *Note: You may use any combination of these together to ensure the filters are working properly.
 
