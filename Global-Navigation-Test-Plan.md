@@ -6,7 +6,7 @@
 ### Super Nav (Donate, Help, Locations, Account)
 1. Verify that the nav items without arrows go to different pages and **do not** drop down.
 1. Verify that the nav items with arrows display the super nav.
-1. Verify that the nav items with arrows collapse after they are expanded.
+1. Verify that the nav items with arrows collapse when they are selected again.
 
 ### Global Navigation
 
