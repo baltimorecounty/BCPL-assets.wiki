@@ -22,7 +22,7 @@ Welcome to the BCPL-assets wiki!
 1. [[Files to Deploy to Polaris]]
 1. [[Polaris Setting Changes]]
 
-## Test Plan (SiteExecutive)
+## Test Plans (SiteExecutive)
 1. [[Index Page Test Plan]]
 1. [[Search Test Plan]]
 1. [[Alerts Test Plan]]
