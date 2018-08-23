@@ -1,6 +1,6 @@
 ## List View
 
-1. On initial load, page skeleton should render in the content area, then cards should fade in.
+1. On initial load, page skeleton should briefly render in the content area, then cards should fade in.
 1. Cards should include post title, thumbnail, short description, publish date and category.
 1. Any card that doesn't have a thumbnail defined should show a "B word" icon as a placeholder.
 1. Cards should be sorted by date, with newest on top.
@@ -8,8 +8,9 @@
 ### Load More/Pagination
 
 1. When clicked, **Load More** button should become inactive, and a spinner should render.
-1. Once loaded, 10 more cards should fade in at the bottom of the list.
-1. Repeat steps **1 and 2** above to verify multiple sets of cards can be loaded.
+1. 10 more cards should fade in at the bottom of the list.
+
+Repeat steps **1 and 2** above to verify multiple sets of cards can be loaded.
 
 ### Filtering
 
