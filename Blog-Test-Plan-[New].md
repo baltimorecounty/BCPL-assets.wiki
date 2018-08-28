@@ -41,3 +41,6 @@ Repeat steps **1 and 2** above to verify multiple sets of cards can be loaded.
 
 ### Left Nav
 1. Verify you can return to the previous page.
+
+## Global
+1. Verify toggling "Adjust Contrast" changes colors but does not affect layout.
