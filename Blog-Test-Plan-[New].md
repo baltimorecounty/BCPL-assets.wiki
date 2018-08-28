@@ -14,9 +14,9 @@ Repeat steps **1 and 2** above to verify multiple sets of cards can be loaded.
 
 ### Counter
 
-1. On initial load, a counter should display the text, "Showing 10 of X posts." X is the total number of active posts.
-1. Selecting the load more button should increase the counter in increments of 10, e.g., "Showing 20 of X posts."
-1. Changing filters should reset the counter to 10. The total number of posts should also change to reflect the number of posts in the selected category.
+1. On initial load, the counter displays the text, "Showing 10 of X posts." X is the total number of active posts.
+1. Selecting the load more button increases the count in increments of 10, e.g., "Showing 20 of X posts."
+1. Changing filters resets the count to 10. The total number of posts should also change to reflect the number of posts in the selected category.
 
 ### Filtering
 
