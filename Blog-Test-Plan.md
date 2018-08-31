@@ -1,5 +1,7 @@
 ## List View
 
+www.bcpl.info/blog
+
 1. On initial load, page skeleton should briefly render in the content area, then cards should fade in.
 1. Cards should include post title, thumbnail, short description, publish date and category.
 1. Any card that doesn't have a thumbnail defined should show a "B word" icon as a placeholder.
