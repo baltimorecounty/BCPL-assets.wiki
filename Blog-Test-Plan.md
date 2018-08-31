@@ -1,4 +1,4 @@
-## List View
+# List View
 
 1. On initial load, page skeleton should briefly render in the content area, then cards should fade in.
 1. Cards should include post title, thumbnail, short description, publish date and category.
