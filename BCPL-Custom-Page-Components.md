@@ -13,29 +13,29 @@ Unless noted below, all web pages are standard Site Executive content pages. The
     <th>Details</th>
   </tr>
   <tr>
-    <td>Blog</td>
+    <td><a href="https://www.bcpl.info/blog">Blog</a></td>
     <td>SE Structured Content (JSON)</td>
-    <td><ul><li>Structured content is consumed in JSON format via our BCPL web service.<li>Front-end UI is a React SPA.The React app is uploaded to SE as the blog layout and landing page views.<li>Individual blog posts are vanilla SE structured content.</ul></td>
+    <td><ul><li>Structured content is consumed in JSON format via the <a href="https://services.bcpl.info">BCPL web service</a>.<li>Front-end UI is a React SPA.<li>The React app is uploaded to SE as the blog layout and landing page views.<li>Individual blog posts are vanilla SE structured content.</ul></td>
   </tr>
   <tr>
     <td>Emergency Alerts</td>
     <td>SE Structured Content (Scraped HTML)</td>
-    <td><ul><li>SE structured content populates a hidden page, which is scraped by the BCPL web service.<li>JavaScript posts active messages and changes alert color based on issue type.</ul> </td>
+    <td><ul><li>SE structured content populates a <a href="https://www.bcpl.info/_structured-content/BCPL_Alerts">hidden page</a>, which is scraped by the <a href="https://services.bcpl.info">BCPL web service</a>.<li>JavaScript posts active messages and changes alert color based on issue type.</ul> </td>
   </tr>
   <tr>
-    <td>Events</td>
-    <td>Evanced API</td>
-    <td><ul><li>Event data is passed via the Demco SignUp API to the BCPL web service.<li>Front-end UI isan Angular SPA.</ul></td>
+    <td><a href="https://www.bcpl.info/events-and-programs/list.html">Events</a></td>
+    <td>SignUp API</td>
+    <td><ul><li>Event data is passed via the <a href="https://bcpl.evanced.info/api/swagger/ui/index#/SignupApi">Demco SignUp API</a> to the <a href="https://services.bcpl.info">BCPL web service</a>.<li>Front-end UI isan Angular SPA.</ul></td>
   </tr>
   <tr>
-    <td>Locations</td>
+    <td><a href="https://www.bcpl.info/locations/index.html">Locations</a></td>
     <td>JSON Data File</td>
-    <td><ul><li>JSON file is uploaded to SE. (See attributes.) <li>Front end UI isan Angular SPA.</ul></td>
+    <td><ul><li>JSON file is uploaded to SE. (See attributes.) <li>Front-end UI is an Angular SPA. <li>Map uses Google Maps API.</ul></td>
   </tr>
   <tr>
-    <td>Research Databases</td>
+    <td><a href="https://www.bcpl.info/books-and-more/databases.html">Research Databases</a></td>
     <td>SE Structured Content (Scraped HTML)</td>
-    <td><ul><li>SE structured content populates a hidden page, which is scraped by the services server.<li>Front-end UI isan Angular SPA.</ul></td>
+    <td><ul><li>SE structured content populates a <a href="https://www.bcpl.info/_structured-content/BCPL_Databases">hidden page</a>, which is scraped by the services server.<li>Front-end UI is an Angular SPA.</ul></td>
   </tr>
 </table>
 
