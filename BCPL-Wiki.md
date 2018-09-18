@@ -42,8 +42,5 @@
 1. [[Template Testing Test Plan]]
 
 ## Test Plan (Polaris)
-1. [[Look and Feel]]
 1. [[General Polaris Test Plan]]
 1. [[Polaris UI Test Plan]]
-1. Verify Payments work
-1. Verify Digital Materials buttons in the search results work.
