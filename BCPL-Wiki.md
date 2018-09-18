@@ -1,4 +1,6 @@
-Welcome to the BCPL-assets wiki!
+## Start Here
+
+1. [[BCPL Custom Page Components]] -- A list of custom and dynamic components on BCPL pages.
 
 ## How-to Guides
 
