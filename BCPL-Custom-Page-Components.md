@@ -48,13 +48,13 @@ Unless noted below, all web pages are standard Site Executive content pages. The
   </tr>
   <tr>
     <td>Book Cover Feed</td>
-    <td>Polaris ContentXChange (JSON)</td>
-    <td><ul><li>JSON data is consumed by our BCPL web service.<li>Front end display is a carousel or grid format utilizing slick.js and handlebars.js.<li>Various display options and behavior of destination link anchor are configurable with custom attributes.</ul></td>
+    <td>Polaris ContentXChange (JSON)<br /><a href="https://catalog.bcpl.lib.md.us/ContentXchange/APICarouselToolkit/1/57636/2?callback=callback"><em>Example</em></a></td>
+    <td><ul><li>JSON data is consumed by our BCPL web service.<li>Front end display is a carousel or grid format utilizing slick.js.<li>Various display options and behavior of destination link anchor are configurable with <a href="https://github.com/baltimorecounty/BCPL-assets/wiki/Creating-a-Book-Carousel-or-Grid">custom attributes and JS settings</a>.</ul></td>
   </tr>
   <tr>
     <td>Events Feed</td>
     <td>Evanced API</td>
-    <td><ul><li>Event data is passed via the Demco SignUp API to our services server.<li>Component front-end UI is Angular. Widget is embedded on SE page as content inclusion<li>Some details of events display is configurable with custom attributes.</ul></td>
+    <td><ul><li>Event data is passed via the Demco SignUp API to our services server.<li>Component front-end UI is Angular. Widget is embedded on SE page as content inclusion.<li>Some details of events display are configurable with <a href="https://github.com/baltimorecounty/BCPL-assets/wiki/Creating-a-Book-Carousel-or-Grid">custom attributes</a>.</ul></td>
   </tr>
   <tr>
     <td>Site Search</td>
