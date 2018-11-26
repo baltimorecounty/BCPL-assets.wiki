@@ -1,6 +1,6 @@
 ## Overview
 
-TODO: describe what the scripts are doing to get the logic on the page. Describe the options that you can pass into [libanswers-locations-email-buttons.js](https://github.com/baltimorecounty/BCPL-assets/blob/integration/js/libanswers-locations-email-buttons.js)
+The [libanswers-locations-email-buttons.js](https://github.com/baltimorecounty/BCPL-assets/blob/integration/js/libanswers-locations-email-buttons.js) javascript will look through the json file that has all branches listed. It then goes through the file building a place holder for each entry. Inside of each entry are a list of options that can be displayed if they are added. A brief description has been supplied for each option below.
 
     **Example**:
     ```javascript
@@ -19,7 +19,7 @@ TODO: describe what the scripts are doing to get the logic on the page. Describe
             "lat": "39.24164898",
             "lng": "-76.71043047"
         },
-        "attributes": [ -- Amenities that this particular branch offers
+        "attributes": [ -- Amenities that this particular branch offers 
             "Filter|Drive-Up Window|Many",
             "Filter|Fax Machines|Many",
             "Filter|Gaming|Many",
