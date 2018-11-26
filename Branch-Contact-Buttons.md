@@ -4,7 +4,7 @@ TODO: describe what the scripts are doing to get the logic on the page. Describe
 
     **Example**:
     ```javascript
-    id": 1,
+        "id": 1, -- Branch ID
         "name": "Arbutus", -- Name of the location
         "libAnswersId": 6319, -- Used to connect javascript to the record
         "address": "855 Sulphur Spring Road", -- Address
