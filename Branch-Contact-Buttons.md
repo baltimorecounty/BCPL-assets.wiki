@@ -1,6 +1,6 @@
 ## Adding a New Branch
 
-1. The branch-amenities.json file will need to be updated in SE (for now) with the new branch locations. A libAnswerID must be added to the new location
+1. The branch-amenities.json file will need to be updated in SE (for now) with the new branch locations. A libAnswerID must be added to the new location <br>
     ex: "libAnswersId": 1234,
 2. After the branch-amenities.json has been updated the constants.js file must be updated with the new Branch ID's
     ex: allBranchIds: [6875,6876,6877,6878,1234],
