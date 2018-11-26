@@ -1,12 +1,12 @@
 ## Adding a New Branch
 
 1. The branch-amenities.json file will need to be updated in SE (for now) with the new branch locations. A libAnswerID must be added to the new location <br>
- &nbsp   ex: "libAnswersId": 1234,
+ex: "libAnswersId": 1234,
 2. After the branch-amenities.json has been updated the constants.js file must be updated with the new Branch ID's <br>
- &nbsp   ex: allBranchIds: [6875,6876,6877,6878,1234], <br>
+ex: allBranchIds: [6875,6876,6877,6878,1234], <br>
 file locations: <br>
- &nbsp   root\dist\data\branch-amenities.json
- &nbsp   root\js\constants.js
+root\dist\data\branch-amenities.json
+root\js\constants.js
 
 ## Removing an existing branch
 
