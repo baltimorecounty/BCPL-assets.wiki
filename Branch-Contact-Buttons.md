@@ -2,6 +2,35 @@
 
 TODO: describe what the scripts are doing to get the logic on the page. Describe the options that you can pass into [libanswers-locations-email-buttons.js](https://github.com/baltimorecounty/BCPL-assets/blob/integration/js/libanswers-locations-email-buttons.js)
 
+    **Example**:
+    ```javascript
+   id": 1,
+        "name": "Arbutus", -- Name of the location
+        "libAnswersId": 6319, -- Used to connect javascript to the record
+        "address": "855 Sulphur Spring Road", -- Address
+        "city": "Arbutus", -- City
+        "zip": "21227", -- Zip
+        "phone": "410-887-1451", --Phone
+        "url": "/branches/arbutus/index.html", -- Website for the branch
+        "email": "arbutus@bcpl.net", -- Generic email
+        "myLibrarianEmail": "arsched@bcpl.net", -- Email directly to librarian
+        "photo": "branch-arbutus.jpg", -- Photo for the branch 
+        "location": { -- GIS location for the map
+            "lat": "39.24164898",
+            "lng": "-76.71043047"
+        },
+        "attributes": [ -- Amenities that this particular branch offers
+            "Filter|Drive-Up Window|Many",
+            "Filter|Fax Machines|Many",
+            "Filter|Gaming|Many",
+            "Filter|Local History Collection|Many",
+            "Filter|Meeting Rooms|Many",
+            "Filter|Passport Services|Many",
+            "Filter|Quiet Areas|Many",
+            "Filter|Study Rooms|Many"
+        ]      ...
+    ```
+
 ## Adding a New Branch
 
 1. The [branch-amenities.json](https://github.com/baltimorecounty/BCPL-assets/blob/integration/dist/data/branch-amenities.json) file will need to be updated in SE (for now) with the new branch locations. A libAnswerID must be added to the new location: 
@@ -10,8 +39,8 @@ TODO: describe what the scripts are doing to get the logic on the page. Describe
     ```javascript
     {
       "id": 1,
-      "name": "Arbutus",
-      "libAnswersId": 6319,
+      "name": "New Branch",
+      "libAnswersId": 1234,
       ...
     ```
 1. After the branch-amenities.json has been updated the [constants.js](https://github.com/baltimorecounty/BCPL-assets/blob/integration/js/constants.js) file must be updated with the new Branch ID's. You will also need to recompile the constants.js file:
