@@ -3,7 +3,7 @@
 1. The branch-amenities.json file will need to be updated in SE (for now) with the new branch locations. A libAnswerID must be added to the new location <br>
 ex: "libAnswersId": 1234,
 2. After the branch-amenities.json has been updated the constants.js file must be updated with the new Branch ID's. You will also need to recompile the constants.js file  <br>
-ex: allBranchIds: [6875,6876,6877,6878,1234], <br>
+ex: allBranchIds: [6875,6876,6877,6878,1234]
 
 
 file locations: <br>
