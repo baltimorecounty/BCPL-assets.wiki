@@ -4,9 +4,11 @@
 ex: "libAnswersId": 1234,
 2. After the branch-amenities.json has been updated the constants.js file must be updated with the new Branch ID's <br>
 ex: allBranchIds: [6875,6876,6877,6878,1234], <br>
+You will also need to recompile the constants.js file 
+
 file locations: <br>
-BCPL-assets/blob/integration/dist/data/branch-amenities.json <br>
-root\js\constants.js
+https://github.com/baltimorecounty/BCPL-assets/blob/integration/dist/data/branch-amenities.json <br>
+https://github.com/baltimorecounty/BCPL-assets/blob/integration/js/constants.js <br>
 
 ## Removing an existing branch
 
