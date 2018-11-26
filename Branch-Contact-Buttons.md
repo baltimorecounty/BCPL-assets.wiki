@@ -28,7 +28,8 @@ TODO: describe what the scripts are doing to get the logic on the page. Describe
             "Filter|Passport Services|Many",
             "Filter|Quiet Areas|Many",
             "Filter|Study Rooms|Many"
-        ]      ...
+        ]      
+...
     ```
 
 ## Adding a New Branch
