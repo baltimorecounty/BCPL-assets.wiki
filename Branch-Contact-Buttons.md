@@ -1,14 +1,19 @@
 ## Adding a New Branch
 
-1. The branch-amenities.json file will need to be updated in SE (for now) with the new branch locations. A libAnswerID must be added to the new location <br>
-ex: "libAnswersId": 1234,
-2. After the branch-amenities.json has been updated the constants.js file must be updated with the new Branch ID's. You will also need to recompile the constants.js file  <br>
-ex: allBranchIds: [6875,6876,6877,6878,1234]
-
-
-file locations: <br>
-https://github.com/baltimorecounty/BCPL-assets/blob/integration/dist/data/branch-amenities.json <br>
-https://github.com/baltimorecounty/BCPL-assets/blob/integration/js/constants.js <br>
+1. The [branch-amenities.json](https://github.com/baltimorecounty/BCPL-assets/blob/integration/dist/data/branch-amenities.json) file will need to be updated in SE (for now) with the new branch locations. A libAnswerID must be added to the new location: 
+**Example**
+```javascript
+{
+  "id": 1,
+  "name": "Arbutus",
+  "libAnswersId": 6319,
+  ...
+```
+2. After the branch-amenities.json has been updated the [constants.js](https://github.com/baltimorecounty/BCPL-assets/blob/integration/js/constants.js) file must be updated with the new Branch ID's. You will also need to recompile the constants.js file:
+**Example**
+```javascript
+allBranchIds: [ 6875, 6876, 6877, 6878, 1234 ]
+```
 
 ## Removing an existing branch
 
