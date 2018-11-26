@@ -13,9 +13,11 @@
 1. After the branch-amenities.json has been updated the [constants.js](https://github.com/baltimorecounty/BCPL-assets/blob/integration/js/constants.js) file must be updated with the new Branch ID's. You will also need to recompile the constants.js file:
 
     **Example**:
-    <pre>
-      allBranchIds: [ 6875, 6876, 6877, 6878, <b>1234</b> ]
-    </pre>
+    ```javascript
+      /* 1234 is your new libanswers id */
+      allBranchIds: [ 6875, 6876, 6877, 6878, 1234 ]
+    ```
+
 ## Removing an existing branch
 
 ## General Contact Link
