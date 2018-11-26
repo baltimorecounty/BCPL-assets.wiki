@@ -16,7 +16,6 @@
     <pre>
       allBranchIds: [ 6875, 6876, 6877, 6878, <b>1234</b> ]
     </pre>
-
 ## Removing an existing branch
 
 ## General Contact Link
