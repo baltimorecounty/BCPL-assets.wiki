@@ -1,3 +1,7 @@
+## Overview
+
+TODO: describe what the scripts are doing to get the logic on the page. Describe the options that you can pass into [libanswers-locations-email-buttons.js](https://github.com/baltimorecounty/BCPL-assets/blob/integration/js/libanswers-locations-email-buttons.js)
+
 ## Adding a New Branch
 
 1. The [branch-amenities.json](https://github.com/baltimorecounty/BCPL-assets/blob/integration/dist/data/branch-amenities.json) file will need to be updated in SE (for now) with the new branch locations. A libAnswerID must be added to the new location: 
