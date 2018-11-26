@@ -20,6 +20,8 @@
 
 ## Removing an existing branch
 
+In order to remove a branch you will need to follow the steps to create a branch, but instead of adding, you will remove the existing data in the [branch-amenities.json](https://github.com/baltimorecounty/BCPL-assets/blob/integration/dist/data/branch-amenities.json) and [constants.js](https://github.com/baltimorecounty/BCPL-assets/blob/integration/js/constants.js) files.
+
 ## General Contact Link
 In order to add a general contact link, simply add a class of `branch-email` to anchor element.
 
