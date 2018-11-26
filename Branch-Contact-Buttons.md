@@ -5,7 +5,7 @@ ex: "libAnswersId": 1234,
 2. After the branch-amenities.json has been updated the constants.js file must be updated with the new Branch ID's <br>
 ex: allBranchIds: [6875,6876,6877,6878,1234], <br>
 file locations: <br>
-root\dist\data\branch-amenities.json
+root\dist\data\branch-amenities.json <br>
 root\js\constants.js
 
 ## Removing an existing branch
