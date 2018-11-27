@@ -1,37 +1,46 @@
 ## Overview
 
-The [libanswers-locations-email-buttons.js](https://github.com/baltimorecounty/BCPL-assets/blob/integration/js/libanswers-locations-email-buttons.js) script will look through the [branch-amenities.json](https://github.com/baltimorecounty/BCPL-assets/blob/integration/dist/data/branch-amenities.json) file that has all the branches and creates a button for each entry that opens a contact form, as long as the LibAnswerId has been added to the constants file. Inside of each entry in the json file are a list of options that can be displayed if they are added. A brief description has been supplied for each option below.
+BCPL utilizes a libanswers product to provide contact forms for each branch. Each branch is given a unique ID which can be provided by the Web Services team. In order to utilize this functionality we have a module located in the main javascript file loaded on each page of the site. This module is responsible for loading a JavaScript file provided by libanswers based on the branches id mentioned above.
 
-**Example**:
-```javascript
-{
-        "id": 1, -- 'Branch ID'
-        "name": "Arbutus", -- 'Name of the location'
-        "libAnswersId": 6319, -- 'Used to connect javascript to the record'
-        "address": "855 Sulphur Spring Road", -- 'Address'
-        "city": "Arbutus", -- 'City'
-        "zip": "21227", -- 'Zip'
-        "phone": "410-887-1451", -- 'Phone'
-        "url": "/branches/arbutus/index.html", -- 'Website for the branch'
-        "email": "arbutus@bcpl.net", -- 'Generic email'
-        "myLibrarianEmail": "arsched@bcpl.net", -- 'Email directly to librarian'
-        "photo": "branch-arbutus.jpg", -- 'Photo for the branch' 
-        "location": { -- 'GIS location for the map'
-            "lat": "39.24164898",
-            "lng": "-76.71043047"
-        },
-        "attributes": [ -- 'Amenities that this particular branch offers' 
-            "Filter|Drive-Up Window|Many",
-            "Filter|Fax Machines|Many",
-            "Filter|Gaming|Many",
-            "Filter|Local History Collection|Many",
-            "Filter|Meeting Rooms|Many",
-            "Filter|Passport Services|Many",
-            "Filter|Quiet Areas|Many",
-            "Filter|Study Rooms|Many"
-        ]      
+## Default Behavior
+
+In order to add a general contact link, simply add a class of `branch-email` to anchor element.
+
+```html
+<a class="branch-email" href="#">Email a General Question or Request</a>
 ```
-          
+
+In order to initialize the default behavior of the module, you can call the module:
+
+```javascript
+$(document).ready(() => {
+  bcpl.libAnswers.init();
+});
+```
+Note: this is already done in the master.js file, which allows you to add the markup without the initialization.
+
+## Custom Behavior
+
+In order to provide additional contact forms, outside of the general contact form, you must specify the branch id's you wish to include and initialize the module. In most cases you can just use the constants for all branch ids `bcpl.constants.libAnswers.allBranchIds`. Your code would look something like:
+
+```javascript
+$(document).ready(() => {
+  bcpl.libAnswers.init({
+    ids: bcpl.constants.libAnswers.allBranchIds
+  });
+});
+```
+
+Your corresponding markup would be:
+
+```html
+<div class="branch-location-email-button s-la-widget" style="display: none;" id="s-la-widget-6319">
+  <button id="s-la-widget-activator-6319" class="btn btn-default s-la-widget-activator" type="button">Email the Arbutus Branch</button>
+</div>
+```
+
+where `6319` is the id of the branch you wish to show the contact form. This markup is the default markup provided by libanswers.
+
 ## Adding a New Branch
 
 1. The [branch-amenities.json](https://github.com/baltimorecounty/BCPL-assets/blob/integration/dist/data/branch-amenities.json) file will need to be updated in SE (for now) with the new branch locations. A libAnswerID must be added to the new location: 
@@ -55,14 +64,3 @@ The [libanswers-locations-email-buttons.js](https://github.com/baltimorecounty/B
 ## Removing an existing branch
 
 In order to remove a branch you will need to follow the steps to create a branch, but instead of adding, you will remove the existing data in the [branch-amenities.json](https://github.com/baltimorecounty/BCPL-assets/blob/integration/dist/data/branch-amenities.json) and [constants.js](https://github.com/baltimorecounty/BCPL-assets/blob/integration/js/constants.js) files.
-
-## Markup
-
-You may want to include a link on the page follow the sections below to include a contact button on your page.
-
-### General Contact Link
-In order to add a general contact link, simply add a class of `branch-email` to anchor element.
-
-```html
-<a class="branch-email" href="#">Email a General Question or Request</a>
-```
