@@ -1,14 +1,14 @@
 ## Overview
 
-BCPL utilizes a libanswers product to provide contact forms for each branch. 
+BCPL utilizes a product called Libanswers to provide contact forms for each branch. 
 
-Each branch is given a unique ID which can be provided by the Web Services team. 
+Each branch has a Libanswers widget ID which can be provided by the Web Services team. 
 
-In order to utilize this functionality we have a module located in our master JavaScript file loaded on each page of the site. This module is responsible for loading a libanswers  JavaScript file that corresponds to a branch and provides contact form functionality. Once this script is loaded on the page, you can add markup that will trigger a modal window which contains the contact form.
+In order to utilize this functionality we have a module located in our master JavaScript file loaded on each page of the site. This module is responsible for loading a Libanswers JavaScript file that corresponds to a branch and provides contact form functionality. Once this script is loaded on the page, you can add markup that will trigger a modal window which contains the contact form.
 
 ## Default Behavior
 
-In order to add a general contact link, simply add a class of `branch-email` to anchor element.
+In order to add a general contact link, simply add a class of `branch-email` to an anchor element.
 
 ```html
 <a class="branch-email" href="#">Email a General Question or Request</a>
@@ -21,11 +21,11 @@ $(document).ready(() => {
   bcpl.libAnswers.init();
 });
 ```
-Note: this is already done in the master.js file, which allows you to add the markup without the initialization.
+Note: This is already done in the master.js file, which allows you to add the markup without the initialization.
 
 ## Custom Behavior
 
-In order to provide additional contact forms, outside of the general contact form, you must specify the branch id's you wish to include and initialize the module. In most cases you can just use the constants for all branch ids `bcpl.constants.libAnswers.allBranchIds`. Your code would look something like:
+In order to provide additional contact forms, outside of the general contact form, you must specify the branch ID's you wish to include and initialize the module. In most cases you can just use the constants for all branch ids `bcpl.constants.libAnswers.allBranchIds`. Your code would look something like:
 
 ```javascript
 $(document).ready(() => {
@@ -43,11 +43,11 @@ Your corresponding markup would be:
 </div>
 ```
 
-where `6319` is the id of the branch you wish to show the contact form. This markup is the default markup provided by libanswers.
+In this case `6319` is the ID of the branch you wish to show the contact form. This markup is the default markup provided by Libanswers.
 
 ## Adding a New Branch
 
-1. The [branch-amenities.json](https://github.com/baltimorecounty/BCPL-assets/blob/integration/dist/data/branch-amenities.json) file will need to be updated in SE (for now) with the new branch locations. A libAnswerID must be added to the new location: 
+1. The [branch-amenities.json](https://github.com/baltimorecounty/BCPL-assets/blob/integration/dist/data/branch-amenities.json) file will need to be updated in SE (for now) with the new branch locations. A libAnswerdId must be added to the new location: 
 
     **Example**:
     ```javascript
@@ -57,7 +57,7 @@ where `6319` is the id of the branch you wish to show the contact form. This mar
       "libAnswersId": 1234,
       ...
     ```
-1. After the branch-amenities.json has been updated the [constants.js](https://github.com/baltimorecounty/BCPL-assets/blob/integration/js/constants.js) file must be updated with the new Branch ID's. You will also need to recompile the constants.js file:
+1. After branch-amenities.json has been updated the [constants.js](https://github.com/baltimorecounty/BCPL-assets/blob/integration/js/constants.js) file must be updated with the new branch ID's. You will also need to recompile the constants.js file:
 
     **Example**:
     ```javascript
