@@ -3,6 +3,34 @@
 The [libanswers-locations-email-buttons.js](https://github.com/baltimorecounty/BCPL-assets/blob/integration/js/libanswers-locations-email-buttons.js) script will look through the [branch-amenities.json](https://github.com/baltimorecounty/BCPL-assets/blob/integration/dist/data/branch-amenities.json) file that has all the branches and creates a place holder for each entry. Inside of each entry are a list of options that can be displayed if they are added. A brief description has been supplied for each option below.
 
 **Example**:
+```javascript
+{
+ ```javascript
+        "id": 1, -- Branch ID
+        "name": "Arbutus", -- Name of the location
+        "libAnswersId": 6319, -- Used to connect javascript to the record
+        "address": "855 Sulphur Spring Road", -- Address
+        "city": "Arbutus", -- City
+        "zip": "21227", -- Zip
+        "phone": "410-887-1451", --Phone
+        "url": "/branches/arbutus/index.html", -- Website for the branch
+        "email": "arbutus@bcpl.net", -- Generic email
+        "myLibrarianEmail": "arsched@bcpl.net", -- Email directly to librarian
+        "photo": "branch-arbutus.jpg", -- Photo for the branch 
+        "location": { -- GIS location for the map
+            "lat": "39.24164898",
+            "lng": "-76.71043047"
+        },
+        "attributes": [ -- Amenities that this particular branch offers 
+            "Filter|Drive-Up Window|Many",
+            "Filter|Fax Machines|Many",
+            "Filter|Gaming|Many",
+            "Filter|Local History Collection|Many",
+            "Filter|Meeting Rooms|Many",
+            "Filter|Passport Services|Many",
+            "Filter|Quiet Areas|Many",
+            "Filter|Study Rooms|Many"
+        ]      
 
           
 ## Adding a New Branch
