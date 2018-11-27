@@ -1,6 +1,6 @@
 ## Overview
 
-BCPL utilizes a libanswers product to provide contact forms for each branch. Each branch is given a unique ID which can be provided by the Web Services team. In order to utilize this functionality we have a module located in the main javascript file loaded on each page of the site. This module is responsible for loading a JavaScript file provided by libanswers based on the branches id mentioned above.
+BCPL utilizes a libanswers product to provide contact forms for each branch. Each branch is given a unique ID which can be provided by the Web Services team. In order to utilize this functionality we have a module located in the main javascript file loaded on each page of the site. This module is responsible for loading a JavaScript file provided by libanswers based on the libanswersid for a given branch. Once this script is loaded on the page, you can add markup that will trigger a modal window which contains the contact form.
 
 ## Default Behavior
 
