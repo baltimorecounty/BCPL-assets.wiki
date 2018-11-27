@@ -5,7 +5,6 @@ The [libanswers-locations-email-buttons.js](https://github.com/baltimorecounty/B
 **Example**:
 ```javascript
 {
- ```javascript
         "id": 1, -- Branch ID
         "name": "Arbutus", -- Name of the location
         "libAnswersId": 6319, -- Used to connect javascript to the record
@@ -31,7 +30,7 @@ The [libanswers-locations-email-buttons.js](https://github.com/baltimorecounty/B
             "Filter|Quiet Areas|Many",
             "Filter|Study Rooms|Many"
         ]      
-
+```
           
 ## Adding a New Branch
 
