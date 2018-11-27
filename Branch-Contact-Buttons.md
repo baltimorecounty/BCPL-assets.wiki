@@ -5,22 +5,22 @@ The [libanswers-locations-email-buttons.js](https://github.com/baltimorecounty/B
 **Example**:
 ```javascript
 {
-        "id": 1, -- Branch ID
-        "name": "Arbutus", -- Name of the location
-        "libAnswersId": 6319, -- Used to connect javascript to the record
-        "address": "855 Sulphur Spring Road", -- Address
-        "city": "Arbutus", -- City
-        "zip": "21227", -- Zip
-        "phone": "410-887-1451", --Phone
-        "url": "/branches/arbutus/index.html", -- Website for the branch
-        "email": "arbutus@bcpl.net", -- Generic email
-        "myLibrarianEmail": "arsched@bcpl.net", -- Email directly to librarian
-        "photo": "branch-arbutus.jpg", -- Photo for the branch 
-        "location": { -- GIS location for the map
+        "id": 1, -- 'Branch ID'
+        "name": "Arbutus", -- 'Name of the location'
+        "libAnswersId": 6319, -- 'Used to connect javascript to the record'
+        "address": "855 Sulphur Spring Road", -- 'Address'
+        "city": "Arbutus", -- 'City'
+        "zip": "21227", -- 'Zip'
+        "phone": "410-887-1451", -- 'Phone'
+        "url": "/branches/arbutus/index.html", -- 'Website for the branch'
+        "email": "arbutus@bcpl.net", -- 'Generic email'
+        "myLibrarianEmail": "arsched@bcpl.net", -- 'Email directly to librarian'
+        "photo": "branch-arbutus.jpg", -- 'Photo for the branch' 
+        "location": { -- 'GIS location for the map'
             "lat": "39.24164898",
             "lng": "-76.71043047"
         },
-        "attributes": [ -- Amenities that this particular branch offers 
+        "attributes": [ -- 'Amenities that this particular branch offers' 
             "Filter|Drive-Up Window|Many",
             "Filter|Fax Machines|Many",
             "Filter|Gaming|Many",
