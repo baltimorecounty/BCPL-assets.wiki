@@ -1,6 +1,7 @@
 ## Overview
 
 The [libanswers-locations-email-buttons.js](https://github.com/baltimorecounty/BCPL-assets/blob/integration/js/libanswers-locations-email-buttons.js) script will look through the [branch-amenities.json](https://github.com/baltimorecounty/BCPL-assets/blob/integration/dist/data/branch-amenities.json) file that has all the branches and creates a place holder for each entry. Inside of each entry are a list of options that can be displayed if they are added. A brief description has been supplied for each option below.
+
 **Example**:
 
           
