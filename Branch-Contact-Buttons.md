@@ -38,9 +38,7 @@ $(document).ready(function() {
 Your corresponding markup would be:
 
 ```html
-<div class="branch-location-email-button s-la-widget" style="display: none;" id="s-la-widget-6319">
-  <button id="s-la-widget-activator-6319" class="btn btn-default s-la-widget-activator" type="button">Email the Arbutus Branch</button>
-</div>
+<div class="branch-location-email-button s-la-widget" style="display: none;" id="s-la-widget-6319"></div>
 ```
 
 In this case `6319` is the ID of the branch you wish to show the contact form. This markup is the default markup provided by Libanswers.
