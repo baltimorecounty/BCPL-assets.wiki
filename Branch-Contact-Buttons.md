@@ -17,7 +17,7 @@ In order to add a general contact link, simply add a class of `branch-email` to 
 In order to initialize the default behavior of the module, you can call the module:
 
 ```javascript
-$(document).ready(() => {
+$(document).ready(function {
   bcpl.libAnswers.init();
 });
 ```
@@ -28,7 +28,7 @@ Note: This is already done in the master.js file, which allows you to add the ma
 In order to provide additional contact forms, outside of the general contact form, you must specify the branch ID's you wish to include and initialize the module. In most cases you can just use the constants for all branch ids `bcpl.constants.libAnswers.allBranchIds`. Your code would look something like:
 
 ```javascript
-$(document).ready(() => {
+$(document).ready(function {
   bcpl.libAnswers.init({
     ids: bcpl.constants.libAnswers.allBranchIds
   });
