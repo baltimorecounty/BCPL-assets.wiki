@@ -5,10 +5,10 @@ Unless noted below, all web pages are standard Site Executive content pages. The
 **Branch detail** pages are template-based. Rather than containing editable content on the page, they share a template that assembles a series of content inclusions. The H1 of each page is pulled from its SE Page Title.
 
 ## Dynamic Content
-### Pages/Apps
+### Pages/Single-Page Apps
 <table>
   <tr>
-    <th>Page/Component</th>
+    <th width="20%">Page/Component</th>
     <th>Data Source</th>
     <th>Details</th>
   </tr>
@@ -42,7 +42,7 @@ Unless noted below, all web pages are standard Site Executive content pages. The
 ### Components/Widgets
 <table>
   <tr>
-    <th>Page/Component</th>
+    <th width="20%">Component</th>
     <th>Data Source</th>
     <th>Details</th>
   </tr>
@@ -60,5 +60,24 @@ Unless noted below, all web pages are standard Site Executive content pages. The
     <td>Site Search</td>
     <td>Google Search Data</td>
     <td><ul><li>Search service is provided by Google CSE.<li>An embedded Google widget is styled to match the site.<li>Some limited control over search options is available in the CSE admin panel.<li>More specific control of the layout is configurable in the widget code and style from site CSS.</ul></td>
+  </tr>
+</table>
+
+### External Applications
+<table>
+  <tr>
+    <th width="20%">Application</th>
+    <th>Data Source</th>
+    <th>Details</th>
+  </tr>
+ <tr>
+    <td><a href="https://jobs.bcpl.info/Careers/">Catalog (Polaris)</a></td>
+    <td>External Tool</td>
+    <td><ul><li>Polaris is an entirely separate application that controls a number of library functions -- the primary uses online include the public catalog and account management.<li>Polaris is heavily styled via custom CSS and direct edits to ASP pages.<li>Additional customization is accomplished via the Polaris desktop client and the Polaris Language Editor.</ul></td>
+  </tr>
+  <tr>
+    <td><a href="https://jobs.bcpl.info/Careers/">Jobs</a></td>
+    <td>External Tool (CyberRecruiter) and SE Structured Content</td>
+    <td><ul><li>Job application and account management are all handled in an external application, <a href="https://jobs.bcpl.info/Careers/">CyberRecruiter</a>, which is managed by BCPL HR.<li>Basic styling of the tool is provided by custom CSS written by Web Services.<li>Basic job details are included as SE structured content for display on the website before linking away to the app.</ul></td>
   </tr>
 </table>
