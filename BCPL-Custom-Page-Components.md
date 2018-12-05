@@ -1,5 +1,11 @@
 ## Standard SE Content
-Unless noted below, all web pages are standard Site Executive content pages. Their **navigation** is defined by a dynamic content module at the folder level. **Breadcrumbs** are defined by folder structure.
+Unless noted below, all web pages are standard Site Executive content pages.
+
+- **Global Navigation** is a single content inclusion applied to every template.
+
+- **Local navigation** is defined by a dynamic content module at the folder level.
+
+- **Breadcrumbs** are defined by folder structure.
 
 ## Non-Standard SE Content
 **Branch detail** pages are template-based. Rather than containing editable content on the page, they share a template that assembles a series of content inclusions. The H1 of each page is pulled from its SE Page Title.
