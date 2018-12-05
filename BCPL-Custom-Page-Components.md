@@ -59,6 +59,6 @@ Unless noted below, all web pages are standard Site Executive content pages. The
   <tr>
     <td>Site Search</td>
     <td>Google Search Data</td>
-    <td><ul><li>Search service is provided by Google CSE.<li>An embedded Google widget is styled to match the site.<li>Some limited control over search options is available in the CSE admin panel.<li>More specific control of the layout is configurable in the widget code.</ul></td>
+    <td><ul><li>Search service is provided by Google CSE.<li>An embedded Google widget is styled to match the site.<li>Some limited control over search options is available in the CSE admin panel.<li>More specific control of the layout is configurable in the widget code and style from site CSS.</ul></td>
   </tr>
 </table>
