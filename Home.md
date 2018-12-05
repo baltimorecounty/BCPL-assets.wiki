@@ -8,11 +8,11 @@ Follow these test plans before every release. In general, bug fixes should be te
  ## How-to Guides
  
 1. [[Branch Contact Buttons]] 
-
 1. [[Creating a Book Carousel or Grid]]
 1. [[Creating Content in Site Executive Guidelines]]
 1. [[Creating a Modal Form]]
 1. [[Creating Related Topics]]
+1. [[Featured Events Widget]]
 1. [[Edit the Homepage Carousel]]
 1. [[Managing the Blog]]
 1. [[MyLibrarian Email Switcher Setup]]
