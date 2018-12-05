@@ -25,7 +25,7 @@ Unless noted below, all web pages are standard Site Executive content pages. The
   <tr>
     <td><a href="https://www.bcpl.info/events-and-programs/list.html">Events</a></td>
     <td>SignUp API</td>
-    <td><ul><li>Event data is passed via the <a href="https://bcpl.evanced.info/api/swagger/ui/index#/SignupApi">Demco SignUp API</a> to the <a href="https://services.bcpl.info">BCPL web service</a>.<li>Front-end UI isan Angular SPA.</ul></td>
+    <td><ul><li>Event data is passed via the <a href="https://bcpl.evanced.info/api/swagger/ui/index#/SignupApi">Demco SignUp API</a> to the <a href="https://services.bcpl.info">BCPL web service</a>.<li>Front-end UI is an Angular SPA.</ul></td>
   </tr>
   <tr>
     <td><a href="https://www.bcpl.info/locations/index.html">Locations</a></td>
