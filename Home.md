@@ -2,7 +2,7 @@
 Start here to learn more about the various dynamic components and make the BCPL site possible -- APIs, JSON data, Angular, React and Handlebars. Basically, all the fancy stuff.
 
 ## [[Test Plans]]
-Follow these test plans before every release. In general, bug fix releases should tested with the test plan for the affected page. Enhancements with localized code changes require page-level testing. Enhancements with a site-wide scope or that update master JS or CSS require sitewide testing.
+Follow these test plans before every release. In general, bug fixes should be tested with the test plan for the affected page. Enhancements with localized code changes require page-level testing. Enhancements with a sitewide scope or that affect master JS or CSS require sitewide testing.
 
 
  ## How-to Guides
