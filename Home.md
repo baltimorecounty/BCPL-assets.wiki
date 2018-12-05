@@ -1,1 +1,2 @@
-Welcome to the BCPL-assets wiki!
+### [[BCPL Custom Page Components]]
+Start here to learn more about the various dynamic components and make the BCPL site possible -- APIs, JSON data, Angular, React and Handlebars. Basically, all the fancy stuff.
