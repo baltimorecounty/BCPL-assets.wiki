@@ -23,26 +23,3 @@ Start here to learn more about the various dynamic components and make the BCPL 
  1. [[Files to Deploy to Polaris]]
  1. [[Polaris Setting Changes]]
  
- ## Test Plans (SiteExecutive)
- 1. [[Index Page Test Plan]]
- 1. [[Search Test Plan]]
- 1. [[Alerts Test Plan]]
- 1. [[Breadcrumbs and Print/Share Test Plan]]
- 1. [[Global Navigation Test Plan]]
-1. [[Locations Page Test Plan]]
-1. [[Location Details Page Test Plan]]
-1. [[Databases Page Test Plan]]
-1. [[Blog Test Plan]]
-1. [[Events Page Test Plan]]
-1. [[Hub Pages Test Plan]]
-1. [[Accordions Test Plan]]
- 1. [[Footer Features Test Plan]]
- 1. [[Modal Gallery Test Plan]]
- 1. [[Template Testing Test Plan]]
- 
- ## Test Plan (Polaris)
- 1. [[Look and Feel]]
- 1. [[General Polaris Test Plan]]
- 1. [[Polaris UI Test Plan]]
- 1. Verify Payments work
- 1. Verify Digital Materials buttons in the search results work.
