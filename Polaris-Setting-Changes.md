@@ -1,6 +1,5 @@
-The following setting changes will need to be made in Polaris.
+The following setting changes were made in Polaris for the 2018 web redeisgn deployment. They are included here for reference in future Polaris upgrades in the case of a regression.
 
-***
 **Administration > Explorer > System > System: BCPL > Profiles > PAC > Enriched Data**
 - Tab: Syndetics
   - Change the *http* in the "URL prefix" field to *https*.
