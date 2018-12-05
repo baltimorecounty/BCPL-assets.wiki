@@ -18,7 +18,7 @@ Unless noted below, all web pages are standard Site Executive content pages. The
     <td><ul><li>Structured content is consumed in JSON format via the <a href="https://services.bcpl.info">BCPL web service</a>.<li>Front-end UI is a React SPA.<li>The React app is uploaded to SE as the blog layout and landing page views.<li>Individual blog posts are vanilla SE structured content.</ul></td>
   </tr>
   <tr>
-    <td>Emergency Alerts</td>
+    <td><a href="https://www.bcpl.info/alerts.html">Emergency Alerts</td>
     <td>SE Structured Content (Scraped HTML)</td>
     <td><ul><li>SE structured content populates a <a href="https://www.bcpl.info/_structured-content/BCPL_Alerts">hidden page</a>, which is scraped by the <a href="https://services.bcpl.info">BCPL web service</a>.<li>JavaScript posts active messages and changes alert color based on issue type.</ul> </td>
   </tr>
