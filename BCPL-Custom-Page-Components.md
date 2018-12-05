@@ -8,7 +8,7 @@ Unless noted below, all web pages are standard Site Executive content pages. The
 ### Pages/Single-Page Apps
 <table>
   <tr>
-    <th width="20%">Page/Component</th>
+    <th>Page/Component</th>
     <th>Data Source</th>
     <th>Details</th>
   </tr>
@@ -42,7 +42,7 @@ Unless noted below, all web pages are standard Site Executive content pages. The
 ### Components/Widgets
 <table>
   <tr>
-    <th width="20%">Component</th>
+    <th>Component</th>
     <th>Data Source</th>
     <th>Details</th>
   </tr>
@@ -66,7 +66,7 @@ Unless noted below, all web pages are standard Site Executive content pages. The
 ### External Applications
 <table>
   <tr>
-    <th width="20%">Application</th>
+    <th>Application</th>
     <th>Data Source</th>
     <th>Details</th>
   </tr>
