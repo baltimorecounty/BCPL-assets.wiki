@@ -7,7 +7,7 @@ Follow these test plans before every release. In general, bug fix releases shoul
 
  ## How-to Guides
  
-1. [[Branch Contact Buttons] 
+1. [[Branch Contact Buttons]] 
 1. [[Contraster Setup]]
 1. [[Creating a Book Carousel or Grid]]
 1. [[Creating Content in Site Executive Guidelines]]
