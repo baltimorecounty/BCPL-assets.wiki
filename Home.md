@@ -8,7 +8,7 @@ Follow these test plans before every release. Make sure to update test plans aft
 Generic guidelines and examples of common design patterns and components on the BCPL site. Use this in conjunction with the How-To Guides below to update pages with common UI elements and interaction components.
 
 ## How-to Guides
-Learn how to deploy and update various components on the BCPL site. Use these in tandem with the BCPL component library.
+Learn how to deploy and update various components on the BCPL site. Use these in tandem with the [BCPL Style Library](https://www.bcpl.info/_style-library/index.html).
  
 1. [[Branch Contact Buttons]] 
 1. [[Creating a Book Carousel or Grid]]
@@ -24,6 +24,7 @@ Learn how to deploy and update various components on the BCPL site. Use these in
 1. [[Contraster Setup]]
 
 ## Release Guides
+Information on various release processes for developers and site admins.
  
 1. [[BCPL Web Service]]
 1. [[Alerts Structured Content]]
