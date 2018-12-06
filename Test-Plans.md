@@ -3,7 +3,7 @@
 - Enhancements with a page-level scope require page-level testing.
 - Enhancements with a sitewide scope or that touch master JS/CSS require sitewide testing.
 
-## Test Plans (SiteExecutive)
+## SiteExecutive
 1. [[Index Page Test Plan]]
 1. [[Search Test Plan]]
 1. [[Alerts Test Plan]]
@@ -20,6 +20,6 @@
 1. [[Modal Gallery Test Plan]]
 1. [[Template Testing Test Plan]]
  
-## Test Plan (Polaris)
+## Polaris
 1. [[General Polaris Test Plan]]
 1. [[Polaris UI Test Plan]]
