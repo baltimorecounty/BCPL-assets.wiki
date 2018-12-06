@@ -2,10 +2,13 @@
 Start here to learn more about the various dynamic components and make the BCPL site possible -- APIs, JSON data, Angular, React and Handlebars. Basically, all the fancy stuff.
 
 ## [[Test Plans]]
-Follow these test plans before every release. In general, bug fixes should be tested with the test plan for the affected page. Enhancements with localized code changes require page-level testing. Enhancements with a sitewide scope or that affect master JS or CSS require sitewide testing.
+Follow these test plans before every release. Make sure to update test plans after any functional changes to a site component.
 
+## [Style Library](https://www.bcpl.info/_style-library/index.html)
+Generic guidelines and examples of common design patterns and components on the BCPL site. Use this in conjunction with the How-To Guides below to update pages with common UI elements and interaction components.
 
- ## How-to Guides
+## How-to Guides
+Learn how to deploy and update various components on the BCPL site. Use these in tandem with the BCPL component library.
  
 1. [[Branch Contact Buttons]] 
 1. [[Creating a Book Carousel or Grid]]
