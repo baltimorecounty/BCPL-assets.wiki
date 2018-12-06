@@ -5,10 +5,10 @@ Start here to learn more about the various dynamic components and make the BCPL 
 Follow these test plans before every release. Make sure to update test plans after any functional changes to a site component.
 
 ## [Style Library](https://www.bcpl.info/_style-library/index.html)
-Generic guidelines and examples of common design patterns and components on the BCPL site. Use this in conjunction with the How-To Guides below to update pages with common UI elements and interaction components.
+Generic guidelines and examples of common design patterns and components on the BCPL site. Use this in conjunction with  and SE Approver Notes and [How-To Guides](#how-to-guides) below to update pages with common UI elements and interaction components.
 
 ## How-to Guides
-Learn how to deploy and update various components on the BCPL site. Use these in tandem with the [BCPL Style Library](https://www.bcpl.info/_style-library/index.html).
+Learn how to deploy and update various components on the BCPL site. Use these in conjunction with the [BCPL Style Library](https://www.bcpl.info/_style-library/index.html) and SE Approver Notes.
  
 1. [[Branch Contact Buttons]] 
 1. [[Creating a Book Carousel or Grid]]
