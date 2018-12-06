@@ -1,11 +1,3 @@
-1. [Standard SE Content](#standard-se-content)
-1. [Non-Standard SE Content](#non-standard-se-content)
-1. [Dynamic Content](#dynamic-content)
-   1. [Pages/Single-Page Apps](#pagessingle-page-apps)
-   1. [Components/Widgets](#componentswidgets)
-   1. [External Applications](#external-applications)
-
-
 ## Standard SE Content
 Unless noted below, all web pages are standard Site Executive content pages.
 
@@ -15,8 +7,7 @@ Unless noted below, all web pages are standard Site Executive content pages.
 
 - **Breadcrumbs** are defined by folder structure.
 
-## Non-Standard SE Content
-**Branch detail** pages are template-based. Rather than containing editable content on the page, they share a template that assembles a series of content inclusions. The H1 of each page is pulled from its SE Page Title.
+- **Branch detail** pages are template-based. Rather than containing editable content on the page, they share a template that assembles a series of content inclusions. The H1 of each page is pulled from its SE Page Title.
 
 ## Dynamic Content
 ### Pages/Single-Page Apps
@@ -77,7 +68,7 @@ Unless noted below, all web pages are standard Site Executive content pages.
   </tr>
 </table>
 
-### External Applications
+## External Applications
 <table>
   <tr>
     <th>Application</th>
