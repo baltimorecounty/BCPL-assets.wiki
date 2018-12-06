@@ -66,6 +66,11 @@ Unless noted below, all web pages are standard Site Executive content pages.
     <td>Google Search Data</td>
     <td><ul><li>Search service is provided by Google CSE.<li>An embedded Google widget is styled to match the site.<li>Some limited control over search options is available in the CSE admin panel.<li>More specific control of the layout is configurable in the widget code and style from site CSS.</ul></td>
   </tr>
+  <tr>
+    <td><a href="https://www.bcpl.info/about-us/job-opportunities.html">Jobs</a></td>
+    <td>SE Structured Content Viewlet</td>
+    <td><ul><li>Basic job details are included as SE structured content to populate a "Current Opportunities" table on the website. Each entry links away to the full job description in the external jobs app, CyberRecruiter.</ul></td>
+  </tr>
 </table>
 
 ## External Applications
@@ -82,7 +87,7 @@ Unless noted below, all web pages are standard Site Executive content pages.
   </tr>
   <tr>
     <td><a href="https://jobs.bcpl.info/Careers/">Jobs (CyberRecruiter)</a></td>
-    <td>External Tool and SE Structured Content</td>
-    <td><ul><li>Job application and account management are all handled in an external application, <a href="https://jobs.bcpl.info/Careers/">CyberRecruiter</a>, which is managed by BCPL HR.<li>Basic styling of the tool is provided by custom CSS written by Web Services.<li>Basic job details are included as SE structured content for display on the website before linking away to the app.</ul></td>
+    <td>External Tool</td>
+    <td><ul><li>Job descriptions, applications and user accounts are all handled in an external application, <a href="https://jobs.bcpl.info/Careers/">CyberRecruiter</a>, which is managed by BCPL HR.<li>Basic styling of the tool is provided by custom CSS written by Web Services.</ul></td>
   </tr>
 </table>
