@@ -1,9 +1,9 @@
 ## Standard SE Content
 Unless noted below, all web pages are standard Site Executive content pages.
 
-- **Global Navigation** is a single content inclusion applied to every template.
+- **Global Navigation** is a content inclusion applied to every template.
 
-- **Local navigation** is defined by a dynamic content module at the folder level.
+- **Local navigation** is a content inclusion defined by a dynamic content module at the folder level.
 
 - **Breadcrumbs** are defined by folder structure.
 
