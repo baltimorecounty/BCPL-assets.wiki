@@ -1,7 +1,7 @@
 **When to Use:**
-- In general, bug fixes should be tested with the test plan for the affected page.
-- Enhancements with a page-level scope require page-level testing.
-- Enhancements with a sitewide scope or that touch master JS/CSS require sitewide testing.
+- Changes with with a page-level scope require page-level testing.
+- Changes with a sitewide scope or that touch master JS/CSS require sitewide testing.
+- Changes to the web service require full testing for the affected feature, and smoke testing for all other features running off that server.
 
 ## SiteExecutive
 1. [[Index Page Test Plan]]
